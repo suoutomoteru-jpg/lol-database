@@ -3,12 +3,12 @@
  "id": 60091,
  "name": "タロン",
  "title": "将軍の懐刀",
- "patch": "16.23.8418428+branch.releases-16-23.content.release",
+ "patch": "16.24.8469498+branch.releases-16-24.content.release",
  "skills": {
   "passive": {
    "name": "慈悲",
-   "description": "通常攻撃が特定の行動妨害効果を受けている敵に対して追加ダメージを与えるようになる。",
-   "source": "lcu",
+   "description": "通常攻撃は<status>スロウ状態</status>、<status>スタン中</status>、<status>スネア</status>、または<status>サプレッション</status>状態の敵に対し、<physicalDamage>10%の追加物理ダメージ</physicalDamage>を与える。",
+   "source": "stringtable",
    "unresolved": []
   },
   "q": {

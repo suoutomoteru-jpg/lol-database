@@ -3,17 +3,17 @@
  "id": 145,
  "name": "カイ＝サ",
  "title": "虚無を知る娘",
- "patch": "16.23.8418428+branch.releases-16-23.content.release",
+ "patch": "16.24.8469498+branch.releases-16-24.content.release",
  "skills": {
   "passive": {
    "name": "ヴォイドスキン",
-   "description": "通常攻撃が4秒間、<keywordMajor>プラズマ</keywordMajor>をスタックさせ、<magicDamage>4〜30（レベル比例） ＋ 魔力の12%(+スタックごとに1〜8（レベル比例） ＋ 魔力の3%)の魔法ダメージ</magicDamage>を追加で与える。4スタックで敵に通常攻撃を行うと<keywordMajor>プラズマ</keywordMajor>を消費し、<magicDamage>減少体力の15%（＋魔力の0.06%）の魔法ダメージ</magicDamage>を与える。周囲の味方はチャンピオンに<status>移動不能効果</status>を与えると1スタックを付与する。<br><br>自身のステータスに応じて、外骨格が通常スキルを進化させる。<br><spellName>イカシアの雨</spellName>: <physicalDamage>40/55/70/85/100/増加攻撃力100</physicalDamage><br><spellName>ヴォイドシーカー</spellName>: <scaleAP>6/魔力100</scaleAP><br><spellName>スーパーチャージ</spellName>: <attackSpeed>0.25%/増加攻撃速度100%</attackSpeed><br><br><rules><keywordMajor>プラズマ</keywordMajor>を消費すると、モンスターには最大で<magicDamage>400の魔法ダメージ</magicDamage>を与える。<br>チャンピオンレベル上昇で増加する<physicalDamage>攻撃力</physicalDamage>は<spellName>「イカシアの雨」</spellName>、<attackSpeed>攻撃速度</attackSpeed>は<spellName>「スーパーチャージ」</spellName>の<keywordMajor>「進化」</keywordMajor>をそれぞれ進める。</rules>",
+   "description": "通常攻撃が4秒間、<keywordMajor>プラズマ</keywordMajor>をスタックさせ、<magicDamage>4〜30（レベル比例） ＋ 魔力の12%(+スタックごとに1〜8（レベル比例） ＋ 魔力の3%)の魔法ダメージ</magicDamage>を追加で与える。4スタックで敵に通常攻撃を行うと<keywordMajor>プラズマ</keywordMajor>を消費し、<magicDamage>減少体力の15%（＋魔力の0.06%）の魔法ダメージ</magicDamage>を与える。周囲の味方はチャンピオンに<status>移動不能効果</status>を与えると1スタックを付与する。<br><br>自身のステータスに応じて、外骨格が通常スキルを進化させる。<br><spellName>イカシアの雨</spellName>: <physicalDamage>35/40/65/80/95/増加攻撃力100</physicalDamage><br><spellName>ヴォイドシーカー</spellName>: <scaleAP>6/魔力100</scaleAP><br><spellName>スーパーチャージ</spellName>: <attackSpeed>0.25%/増加攻撃速度100%</attackSpeed><br><br><rules><keywordMajor>プラズマ</keywordMajor>を消費すると、モンスターには最大で<magicDamage>400の魔法ダメージ</magicDamage>を与える。<br>チャンピオンレベル上昇で増加する<physicalDamage>攻撃力</physicalDamage>は<spellName>「イカシアの雨」</spellName>、<attackSpeed>攻撃速度</attackSpeed>は<spellName>「スーパーチャージ」</spellName>の<keywordMajor>「進化」</keywordMajor>をそれぞれ進める。</rules>",
    "source": "stringtable",
    "unresolved": []
   },
   "q": {
    "name": "イカシアの雨",
-   "description": "6発のミサイルを発射する。ミサイルは周囲の敵に分散して、それぞれ<physicalDamage>40/55/70/85/100（＋増加攻撃力の55% ＋魔力の20%）の物理ダメージ</physicalDamage>を最大まで与える。同じチャンピオンまたはモンスターに複数のミサイルが当たると、与えるダメージが25%になる。<br><br><keywordMajor>進化</keywordMajor>: 代わりに12発のミサイルを発射する。<br>現在: <physicalDamage>/100増加攻撃力</physicalDamage>",
+   "description": "6発のミサイルを発射する。ミサイルは周囲の敵に分散して、それぞれ<physicalDamage>35/50/65/80/95（＋増加攻撃力の55% ＋魔力の15%）の物理ダメージ</physicalDamage>を最大まで与える。同じチャンピオンまたはモンスターに複数のミサイルが当たると、与えるダメージが25%になる。<br><br><keywordMajor>進化</keywordMajor>: 代わりに12発のミサイルを発射する。<br>現在: <physicalDamage>/100増加攻撃力</physicalDamage>",
    "cooldown": "10/9/8/7/6",
    "cost": "55",
    "range": "600",

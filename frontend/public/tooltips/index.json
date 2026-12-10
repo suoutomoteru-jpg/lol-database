@@ -1,6 +1,6 @@
 {
- "patch": "16.23.8418428+branch.releases-16-23.content.release",
- "generatedAt": "2026-12-04T03:52:48.820992+00:00",
+ "patch": "16.24.8469498+branch.releases-16-24.content.release",
+ "generatedAt": "2026-12-10T17:40:58.283277+00:00",
  "champions": [
   {
    "alias": "Aatrox",
@@ -840,7 +840,7 @@
    "id": 60091,
    "name": "タロン",
    "unresolvedCount": 0,
-   "passiveSource": "lcu"
+   "passiveSource": "stringtable"
   },
   {
    "alias": "Jade_Taric",
@@ -889,14 +889,14 @@
    "id": 60077,
    "name": "ウディア",
    "unresolvedCount": 1,
-   "passiveSource": "lcu"
+   "passiveSource": "stringtable"
   },
   {
    "alias": "Jade_Urgot",
    "id": 60006,
    "name": "アーゴット",
-   "unresolvedCount": 0,
-   "passiveSource": "lcu"
+   "unresolvedCount": 1,
+   "passiveSource": "stringtable"
   },
   {
    "alias": "Jade_Vayne",

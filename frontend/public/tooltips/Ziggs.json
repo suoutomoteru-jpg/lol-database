@@ -3,7 +3,7 @@
  "id": 115,
  "name": "ジグス",
  "title": "ヘクス爆薬のエキスパート",
- "patch": "16.23.8418428+branch.releases-16-23.content.release",
+ "patch": "16.24.8469498+branch.releases-16-24.content.release",
  "skills": {
   "passive": {
    "name": "ショートヒューズ",
@@ -23,7 +23,7 @@
   },
   "w": {
    "name": "エンジニアボム",
-   "description": "発動の4秒後、またはこのスキルを<recast>再発動</recast>した時に起爆するヨードルグレネードを投げる。敵に<magicDamage>70/105/140/175/210（＋魔力の50%）の魔法ダメージ</magicDamage>を与えて<status>ノック</status><status>バック</status>させる。ジグスも弾き飛ばされるがダメージは受けない。<br><br>「エンジニアボム」は体力が25/27.5/30/32.5/35%未満のタワーを自動的に破壊する。",
+   "description": "発動の4秒後、またはこのスキルを<recast>再発動</recast>した時に起爆するヨードルグレネードを投げる。敵に<magicDamage>70/115/160/205/250（＋魔力の50%）の魔法ダメージ</magicDamage>を与えて<status>ノック</status><status>バック</status>させる。ジグスも弾き飛ばされるがダメージは受けない。<br><br>「エンジニアボム」は体力が25/27.5/30/32.5/35%未満のタワーを自動的に破壊する。",
    "cooldown": "20/18/16/14/12",
    "cost": "80",
    "range": "1000",

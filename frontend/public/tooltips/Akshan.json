@@ -3,7 +3,7 @@
  "id": 166,
  "name": "アクシャン",
  "title": "流浪の番人",
- "patch": "16.23.8418428+branch.releases-16-23.content.release",
+ "patch": "16.24.8469498+branch.releases-16-24.content.release",
  "skills": {
   "passive": {
    "name": "ダーティーファイト",
@@ -33,7 +33,7 @@
   },
   "e": {
    "name": "ヒーロースイング",
-   "description": "<spellActive>発動1回目:</spellActive> グラップルフックを発射し、最初に命中した地形に突き刺す。<br><br><spellActive>発動2回目:</spellActive> 地形の周囲をスイングし、最も近い敵を連続で攻撃して、1発ごとに<physicalDamage>8/16/24/32/40（＋合計攻撃力の25%）の物理ダメージ</physicalDamage>を与える。<br><br><spellActive>発動3回目:</spellActive> ロープから飛び降りて最後の一撃を放つ。<br><br>敵チャンピオンか地形に衝突した場合は、スイングが早めに終了する。<br><br>チャンピオンからキルまたはアシストを奪うと、このスキルのクールダウンが解消される。",
+   "description": "<spellActive>発動1回目:</spellActive> グラップルフックを発射し、最初に命中した地形に突き刺す。<br><br><spellActive>発動2回目:</spellActive> 地形の周囲をスイングし、最も近い敵を連続で攻撃して、1発ごとに<physicalDamage>12/21/30/39/48（＋合計攻撃力の25%）の物理ダメージ</physicalDamage>を与える。<br><br><spellActive>発動3回目:</spellActive> ロープから飛び降りて最後の一撃を放つ。<br><br>敵チャンピオンか地形に衝突した場合は、スイングが早めに終了する。<br><br>チャンピオンからキルまたはアシストを奪うと、このスキルのクールダウンが解消される。",
    "cooldown": "18/16.5/15/13.5/12",
    "cost": "70",
    "range": "800",

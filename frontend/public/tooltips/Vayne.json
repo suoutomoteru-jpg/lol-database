@@ -3,7 +3,7 @@
  "id": 67,
  "name": "ヴェイン",
  "title": "ナイトハンター",
- "patch": "16.23.8418428+branch.releases-16-23.content.release",
+ "patch": "16.24.8469498+branch.releases-16-24.content.release",
  "skills": {
   "passive": {
    "name": "ナイトハンター",
@@ -13,7 +13,7 @@
   },
   "q": {
    "name": "タンブル",
-   "description": "短い距離を転がり、次の通常攻撃が追加で<physicalDamage>合計攻撃力の75/85/95/105/115% ＋ 魔力の50%の物理ダメージ</physicalDamage>を与える。<br><br><rules>このスキルはダメージを与えた際にスキル命中時効果を発動する。</rules>",
+   "description": "短い距離を転がり、次の通常攻撃が追加で<physicalDamage>合計攻撃力の85/95/105/115/125% ＋ 魔力の50%の物理ダメージ</physicalDamage>を与える。<br><br><rules>このスキルはダメージを与えた際にスキル命中時効果を発動する。</rules>",
    "cooldown": "6/5/4/3/2",
    "cost": "30",
    "range": "300",

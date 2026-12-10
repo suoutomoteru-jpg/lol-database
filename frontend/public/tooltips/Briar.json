@@ -3,7 +3,7 @@
  "id": 233,
  "name": "ブライアー",
  "title": "枷と飢え",
- "patch": "16.23.8418428+branch.releases-16-23.content.release",
+ "patch": "16.24.8469498+branch.releases-16-24.content.release",
  "skills": {
   "passive": {
    "name": "真紅の呪い",
@@ -13,7 +13,7 @@
   },
   "q": {
    "name": "ヘッドラッシュ",
-   "description": "対象のもとに跳躍して0.85秒間<status>スタン</status>させ、<physicalDamage>60/85/110/135/160（＋魔力の60% ＋増加攻撃力の80%）の物理ダメージ</physicalDamage>を与える。さらに5秒間、<scaleArmor>物理防御</scaleArmor>と<scaleMR>魔法防御</scaleMR>を10/12.5/15/17.5/20%低下させる。<br><br><rules>このスキルを<keywordMajor>「血の狂乱」</keywordMajor>中にミニオンまたはモンスターに対して発動した場合、チャンピオンを優先して攻撃しなくなる。</rules>",
+   "description": "対象のもとに跳躍して0.85秒間<status>スタン</status>させ、<physicalDamage>60/85/110/135/160（＋魔力の60% ＋増加攻撃力の60%）の物理ダメージ</physicalDamage>を与える。さらに5秒間、<scaleArmor>物理防御</scaleArmor>と<scaleMR>魔法防御</scaleMR>を10/12.5/15/17.5/20%低下させる。<br><br><rules>このスキルを<keywordMajor>「血の狂乱」</keywordMajor>中にミニオンまたはモンスターに対して発動した場合、チャンピオンを優先して攻撃しなくなる。</rules>",
    "cooldown": "13/12/11/10/9",
    "cost": "",
    "range": "475",
@@ -33,7 +33,7 @@
   },
   "e": {
    "name": "呪福の叫び",
-   "description": "<charge>チャージ開始:</charge> <keywordMajor>「血の狂乱」</keywordMajor>状態を解除してエネルギーを溜める。チャージ中は35%のダメージ軽減効果を獲得し、1秒かけて<healing>合計体力の10/11.5/13/14.5/16%の体力</healing>を回復する。<br><br><release>解放:</release> 叫び声を上げ、チャージ時間に応じて最大<magicDamage>80/115/150/185/220（＋増加攻撃力の100% ＋魔力の100%）の魔法ダメージ</magicDamage>を与え、0.5秒間80%の<status>スロウ効果</status>を付与する。最大までチャージすると、叫び声が敵を<status>ノックバック</status>させる。対象が壁に当たった場合、<magicDamage>140/215/290/365/440（＋増加攻撃力の240% ＋魔力の240%）の魔法ダメージ</magicDamage>を与えて、1.5秒間<status>スタン</status>させる。",
+   "description": "<charge>チャージ開始:</charge> <keywordMajor>「血の狂乱」</keywordMajor>状態を解除してエネルギーを溜める。チャージ中は35%のダメージ軽減効果を獲得し、1秒かけて<healing>合計体力の10/11.5/13/14.5/16%の体力</healing>を回復する。<br><br><release>解放:</release> 叫び声を上げ、チャージ時間に応じて最大<magicDamage>80/115/150/185/220（＋増加攻撃力の100% ＋魔力の100%）の魔法ダメージ</magicDamage>を与え、0.5秒間80%の<status>スロウ効果</status>を付与する。最大までチャージすると、叫び声が敵を<status>ノックバック</status>させる。対象が壁に当たった場合、<magicDamage>120/185/250/315/380（＋増加攻撃力の200% ＋魔力の240%）の魔法ダメージ</magicDamage>を与えて、1.5秒間<status>スタン</status>させる。",
    "cooldown": "16",
    "cost": "",
    "range": "400",

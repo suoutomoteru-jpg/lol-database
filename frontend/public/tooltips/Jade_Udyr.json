@@ -3,12 +3,12 @@
  "id": 60077,
  "name": "ウディア",
  "title": "動物霊",
- "patch": "16.23.8418428+branch.releases-16-23.content.release",
+ "patch": "16.24.8469498+branch.releases-16-24.content.release",
  "skills": {
   "passive": {
    "name": "猩々の型",
-   "description": "型を変更すると、一時的に攻撃速度と移動速度が増加するスタックを獲得する。",
-   "source": "lcu",
+   "description": "型を変更すると、5秒間、<attackSpeed>攻撃速度が10%</attackSpeed>、<speed>移動速度が5</speed>増加する。この効果は最大3回スタックする。",
+   "source": "stringtable",
    "unresolved": []
   },
   "q": {

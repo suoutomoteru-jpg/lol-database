@@ -3,7 +3,7 @@
  "id": 62,
  "name": "ウーコン",
  "title": "美猴王",
- "patch": "16.23.8418428+branch.releases-16-23.content.release",
+ "patch": "16.24.8469498+branch.releases-16-24.content.release",
  "skills": {
   "passive": {
    "name": "岩の皮膚",
@@ -23,7 +23,7 @@
   },
   "w": {
    "name": "戦士の幻惑",
-   "description": "ダッシュして1秒間<keywordStealth>インビジブル</keywordStealth>状態になり、発動地点に自身の動かない<keywordMajor>分身</keywordMajor>を4秒間出現させる。<br><br><keywordMajor>分身</keywordMajor>はウーコンが直前にダメージを与えた近くにいる敵を攻撃し、ウーコンがアルティメットスキルを使用するとそれを模倣する。<keywordMajor>分身</keywordMajor>の与えるダメージは通常の40/45/50/55/60%になる。",
+   "description": "ダッシュして1秒間<keywordStealth>インビジブル</keywordStealth>状態になり、発動地点に自身の動かない<keywordMajor>分身</keywordMajor>を4秒間出現させる。<br><br><keywordMajor>分身</keywordMajor>はウーコンが直前にダメージを与えた近くにいる敵を攻撃し、ウーコンがアルティメットスキルを使用するとそれを模倣する。<keywordMajor>分身</keywordMajor>の与えるダメージは通常の35/40/45/50/55%になる。",
    "cooldown": "22/21/20/19/18",
    "cost": "60/55/50/45/40",
    "range": "275",
