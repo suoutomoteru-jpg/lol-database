@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01T00:45:12.204668+00:00",
+ "generatedAt": "2027-01-02T00:58:00.183903+00:00",
  "patch": "live",
  "queue": "RANKED_SOLO_5x5",
- "sampledMatches": 363077,
+ "sampledMatches": 365386,
  "buckets": {
   "early": {
    "maxMinutes": 20
@@ -19,2592 +19,2592 @@
   {
    "alias": "Aatrox",
    "early": {
-    "games": 3048,
-    "wins": 1469,
+    "games": 3059,
+    "wins": 1475,
     "winrate": 48.2
    },
    "mid": {
-    "games": 16088,
-    "wins": 7857,
+    "games": 16188,
+    "wins": 7905,
     "winrate": 48.8
    },
    "late": {
-    "games": 3060,
-    "wins": 1452,
-    "winrate": 47.5
+    "games": 3081,
+    "wins": 1461,
+    "winrate": 47.4
    }
   },
   {
    "alias": "Ahri",
    "early": {
-    "games": 4217,
-    "wins": 2019,
-    "winrate": 47.9
+    "games": 4240,
+    "wins": 2027,
+    "winrate": 47.8
    },
    "mid": {
-    "games": 26260,
-    "wins": 13417,
+    "games": 26461,
+    "wins": 13517,
     "winrate": 51.1
    },
    "late": {
-    "games": 5818,
-    "wins": 2949,
-    "winrate": 50.7
+    "games": 5862,
+    "wins": 2965,
+    "winrate": 50.6
    }
   },
   {
    "alias": "Akali",
    "early": {
-    "games": 4828,
-    "wins": 2516,
+    "games": 4862,
+    "wins": 2535,
     "winrate": 52.1
    },
    "mid": {
-    "games": 26025,
-    "wins": 12746,
+    "games": 26206,
+    "wins": 12843,
     "winrate": 49.0
    },
    "late": {
-    "games": 5587,
-    "wins": 2650,
+    "games": 5624,
+    "wins": 2668,
     "winrate": 47.4
    }
   },
   {
    "alias": "Akshan",
    "early": {
-    "games": 1313,
-    "wins": 707,
-    "winrate": 53.8
+    "games": 1323,
+    "wins": 714,
+    "winrate": 54.0
    },
    "mid": {
-    "games": 8344,
-    "wins": 4074,
-    "winrate": 48.8
+    "games": 8415,
+    "wins": 4112,
+    "winrate": 48.9
    },
    "late": {
-    "games": 1460,
-    "wins": 706,
+    "games": 1471,
+    "wins": 712,
     "winrate": 48.4
    }
   },
   {
    "alias": "Alistar",
    "early": {
-    "games": 5242,
-    "wins": 2779,
+    "games": 5273,
+    "wins": 2796,
     "winrate": 53.0
    },
    "mid": {
-    "games": 23724,
-    "wins": 12566,
-    "winrate": 53.0
+    "games": 23887,
+    "wins": 12645,
+    "winrate": 52.9
    },
    "late": {
-    "games": 3116,
-    "wins": 1606,
+    "games": 3135,
+    "wins": 1616,
     "winrate": 51.5
    }
   },
   {
    "alias": "Ambessa",
    "early": {
-    "games": 4275,
-    "wins": 1992,
+    "games": 4295,
+    "wins": 2002,
     "winrate": 46.6
    },
    "mid": {
-    "games": 21512,
-    "wins": 10375,
+    "games": 21628,
+    "wins": 10431,
     "winrate": 48.2
    },
    "late": {
-    "games": 3228,
-    "wins": 1583,
+    "games": 3243,
+    "wins": 1589,
     "winrate": 49.0
    }
   },
   {
    "alias": "Amumu",
    "early": {
-    "games": 1010,
-    "wins": 507,
-    "winrate": 50.2
+    "games": 1016,
+    "wins": 512,
+    "winrate": 50.4
    },
    "mid": {
-    "games": 6801,
-    "wins": 3519,
-    "winrate": 51.7
+    "games": 6848,
+    "wins": 3544,
+    "winrate": 51.8
    },
    "late": {
-    "games": 1971,
-    "wins": 1005,
-    "winrate": 51.0
+    "games": 1987,
+    "wins": 1018,
+    "winrate": 51.2
    }
   },
   {
    "alias": "Anivia",
    "early": {
-    "games": 2066,
-    "wins": 1047,
+    "games": 2082,
+    "wins": 1056,
     "winrate": 50.7
    },
    "mid": {
-    "games": 10953,
-    "wins": 5521,
+    "games": 11039,
+    "wins": 5569,
     "winrate": 50.4
    },
    "late": {
-    "games": 2078,
-    "wins": 1021,
-    "winrate": 49.1
+    "games": 2091,
+    "wins": 1028,
+    "winrate": 49.2
    }
   },
   {
    "alias": "Annie",
    "early": {
-    "games": 1082,
-    "wins": 494,
-    "winrate": 45.7
+    "games": 1088,
+    "wins": 495,
+    "winrate": 45.5
    },
    "mid": {
-    "games": 6446,
-    "wins": 3335,
-    "winrate": 51.7
+    "games": 6488,
+    "wins": 3361,
+    "winrate": 51.8
    },
    "late": {
-    "games": 1408,
-    "wins": 768,
-    "winrate": 54.5
+    "games": 1423,
+    "wins": 777,
+    "winrate": 54.6
    }
   },
   {
    "alias": "Aphelios",
    "early": {
-    "games": 3159,
-    "wins": 1426,
-    "winrate": 45.1
+    "games": 3175,
+    "wins": 1436,
+    "winrate": 45.2
    },
    "mid": {
-    "games": 16282,
-    "wins": 7997,
+    "games": 16359,
+    "wins": 8038,
     "winrate": 49.1
    },
    "late": {
-    "games": 2674,
-    "wins": 1386,
-    "winrate": 51.8
+    "games": 2686,
+    "wins": 1393,
+    "winrate": 51.9
    }
   },
   {
    "alias": "Ashe",
    "early": {
-    "games": 3026,
-    "wins": 1387,
-    "winrate": 45.8
+    "games": 3033,
+    "wins": 1391,
+    "winrate": 45.9
    },
    "mid": {
-    "games": 17563,
-    "wins": 8757,
+    "games": 17663,
+    "wins": 8808,
     "winrate": 49.9
    },
    "late": {
-    "games": 4676,
-    "wins": 2314,
+    "games": 4697,
+    "wins": 2324,
     "winrate": 49.5
    }
   },
   {
    "alias": "AurelionSol",
    "early": {
-    "games": 1378,
-    "wins": 656,
-    "winrate": 47.6
+    "games": 1388,
+    "wins": 662,
+    "winrate": 47.7
    },
    "mid": {
-    "games": 8628,
-    "wins": 4388,
+    "games": 8684,
+    "wins": 4417,
     "winrate": 50.9
    },
    "late": {
-    "games": 1954,
-    "wins": 1097,
-    "winrate": 56.1
+    "games": 1966,
+    "wins": 1104,
+    "winrate": 56.2
    }
   },
   {
    "alias": "Aurora",
    "early": {
-    "games": 2003,
-    "wins": 1002,
-    "winrate": 50.0
+    "games": 2017,
+    "wins": 1010,
+    "winrate": 50.1
    },
    "mid": {
-    "games": 11017,
-    "wins": 5415,
+    "games": 11092,
+    "wins": 5452,
     "winrate": 49.2
    },
    "late": {
-    "games": 2135,
-    "wins": 1063,
-    "winrate": 49.8
+    "games": 2151,
+    "wins": 1073,
+    "winrate": 49.9
    }
   },
   {
    "alias": "Azir",
    "early": {
-    "games": 1054,
+    "games": 1059,
     "wins": 466,
-    "winrate": 44.2
+    "winrate": 44.0
    },
    "mid": {
-    "games": 6207,
-    "wins": 2978,
-    "winrate": 48.0
+    "games": 6247,
+    "wins": 2992,
+    "winrate": 47.9
    },
    "late": {
-    "games": 1130,
-    "wins": 593,
+    "games": 1132,
+    "wins": 594,
     "winrate": 52.5
    }
   },
   {
    "alias": "Bard",
    "early": {
-    "games": 3332,
-    "wins": 1603,
+    "games": 3349,
+    "wins": 1611,
     "winrate": 48.1
    },
    "mid": {
-    "games": 15902,
-    "wins": 7876,
+    "games": 15996,
+    "wins": 7918,
     "winrate": 49.5
    },
    "late": {
-    "games": 2512,
-    "wins": 1186,
-    "winrate": 47.2
+    "games": 2528,
+    "wins": 1195,
+    "winrate": 47.3
    }
   },
   {
    "alias": "Belveth",
    "early": {
-    "games": 1443,
-    "wins": 566,
-    "winrate": 39.2
+    "games": 1449,
+    "wins": 569,
+    "winrate": 39.3
    },
    "mid": {
-    "games": 8534,
-    "wins": 4431,
+    "games": 8599,
+    "wins": 4466,
     "winrate": 51.9
    },
    "late": {
-    "games": 1061,
-    "wins": 627,
-    "winrate": 59.1
+    "games": 1074,
+    "wins": 638,
+    "winrate": 59.4
    }
   },
   {
    "alias": "Blitzcrank",
    "early": {
-    "games": 3058,
-    "wins": 1639,
+    "games": 3075,
+    "wins": 1649,
     "winrate": 53.6
    },
    "mid": {
-    "games": 18338,
-    "wins": 9398,
+    "games": 18447,
+    "wins": 9450,
     "winrate": 51.2
    },
    "late": {
-    "games": 3713,
-    "wins": 1857,
-    "winrate": 50.0
+    "games": 3732,
+    "wins": 1868,
+    "winrate": 50.1
    }
   },
   {
    "alias": "Brand",
    "early": {
-    "games": 1262,
-    "wins": 593,
+    "games": 1267,
+    "wins": 595,
     "winrate": 47.0
    },
    "mid": {
-    "games": 8823,
-    "wins": 4554,
+    "games": 8875,
+    "wins": 4579,
     "winrate": 51.6
    },
    "late": {
-    "games": 2926,
-    "wins": 1458,
+    "games": 2939,
+    "wins": 1463,
     "winrate": 49.8
    }
   },
   {
    "alias": "Braum",
    "early": {
-    "games": 2237,
-    "wins": 1042,
-    "winrate": 46.6
+    "games": 2246,
+    "wins": 1045,
+    "winrate": 46.5
    },
    "mid": {
-    "games": 12134,
-    "wins": 6214,
+    "games": 12200,
+    "wins": 6250,
     "winrate": 51.2
    },
    "late": {
-    "games": 1835,
-    "wins": 1026,
+    "games": 1840,
+    "wins": 1028,
     "winrate": 55.9
    }
   },
   {
    "alias": "Briar",
    "early": {
-    "games": 1737,
-    "wins": 912,
+    "games": 1745,
+    "wins": 916,
     "winrate": 52.5
    },
    "mid": {
-    "games": 10831,
-    "wins": 5538,
-    "winrate": 51.1
+    "games": 10884,
+    "wins": 5568,
+    "winrate": 51.2
    },
    "late": {
-    "games": 2938,
-    "wins": 1504,
-    "winrate": 51.2
+    "games": 2951,
+    "wins": 1509,
+    "winrate": 51.1
    }
   },
   {
    "alias": "Caitlyn",
    "early": {
-    "games": 5193,
-    "wins": 2518,
+    "games": 5211,
+    "wins": 2525,
     "winrate": 48.5
    },
    "mid": {
-    "games": 29860,
-    "wins": 14762,
+    "games": 30005,
+    "wins": 14827,
     "winrate": 49.4
    },
    "late": {
-    "games": 7376,
-    "wins": 3634,
-    "winrate": 49.3
+    "games": 7421,
+    "wins": 3654,
+    "winrate": 49.2
    }
   },
   {
    "alias": "Camille",
    "early": {
-    "games": 4753,
-    "wins": 2457,
-    "winrate": 51.7
+    "games": 4785,
+    "wins": 2470,
+    "winrate": 51.6
    },
    "mid": {
-    "games": 22752,
-    "wins": 11312,
+    "games": 22919,
+    "wins": 11391,
     "winrate": 49.7
    },
    "late": {
-    "games": 3322,
-    "wins": 1621,
+    "games": 3348,
+    "wins": 1634,
     "winrate": 48.8
    }
   },
   {
    "alias": "Cassiopeia",
    "early": {
-    "games": 2251,
-    "wins": 1131,
+    "games": 2258,
+    "wins": 1134,
     "winrate": 50.2
    },
    "mid": {
-    "games": 10571,
-    "wins": 5313,
+    "games": 10637,
+    "wins": 5349,
     "winrate": 50.3
    },
    "late": {
-    "games": 1594,
-    "wins": 836,
+    "games": 1605,
+    "wins": 841,
     "winrate": 52.4
    }
   },
   {
    "alias": "Chogath",
    "early": {
-    "games": 3401,
-    "wins": 1549,
+    "games": 3415,
+    "wins": 1554,
     "winrate": 45.5
    },
    "mid": {
-    "games": 20692,
-    "wins": 10184,
-    "winrate": 49.2
+    "games": 20804,
+    "wins": 10249,
+    "winrate": 49.3
    },
    "late": {
-    "games": 4767,
-    "wins": 2526,
-    "winrate": 53.0
+    "games": 4797,
+    "wins": 2546,
+    "winrate": 53.1
    }
   },
   {
    "alias": "Corki",
    "early": {
-    "games": 3318,
-    "wins": 1658,
-    "winrate": 50.0
+    "games": 3350,
+    "wins": 1672,
+    "winrate": 49.9
    },
    "mid": {
-    "games": 15458,
-    "wins": 7531,
+    "games": 15631,
+    "wins": 7618,
     "winrate": 48.7
    },
    "late": {
-    "games": 2273,
-    "wins": 1091,
-    "winrate": 48.0
+    "games": 2307,
+    "wins": 1105,
+    "winrate": 47.9
    }
   },
   {
    "alias": "Darius",
    "early": {
-    "games": 3106,
-    "wins": 1653,
+    "games": 3117,
+    "wins": 1657,
     "winrate": 53.2
    },
    "mid": {
-    "games": 18833,
-    "wins": 9469,
+    "games": 18939,
+    "wins": 9518,
     "winrate": 50.3
    },
    "late": {
-    "games": 4279,
-    "wins": 2192,
-    "winrate": 51.2
+    "games": 4309,
+    "wins": 2209,
+    "winrate": 51.3
    }
   },
   {
    "alias": "Diana",
    "early": {
-    "games": 2540,
-    "wins": 1314,
-    "winrate": 51.7
+    "games": 2559,
+    "wins": 1321,
+    "winrate": 51.6
    },
    "mid": {
-    "games": 14644,
-    "wins": 7254,
-    "winrate": 49.5
+    "games": 14756,
+    "wins": 7316,
+    "winrate": 49.6
    },
    "late": {
-    "games": 3074,
-    "wins": 1482,
-    "winrate": 48.2
+    "games": 3103,
+    "wins": 1493,
+    "winrate": 48.1
    }
   },
   {
    "alias": "DrMundo",
    "early": {
-    "games": 2277,
-    "wins": 1067,
-    "winrate": 46.9
+    "games": 2291,
+    "wins": 1077,
+    "winrate": 47.0
    },
    "mid": {
-    "games": 13354,
-    "wins": 6643,
+    "games": 13451,
+    "wins": 6690,
     "winrate": 49.7
    },
    "late": {
-    "games": 2698,
-    "wins": 1405,
+    "games": 2715,
+    "wins": 1414,
     "winrate": 52.1
    }
   },
   {
    "alias": "Draven",
    "early": {
-    "games": 2206,
-    "wins": 1131,
+    "games": 2220,
+    "wins": 1138,
     "winrate": 51.3
    },
    "mid": {
-    "games": 11048,
-    "wins": 5543,
+    "games": 11125,
+    "wins": 5584,
     "winrate": 50.2
    },
    "late": {
-    "games": 1756,
-    "wins": 865,
-    "winrate": 49.3
+    "games": 1769,
+    "wins": 870,
+    "winrate": 49.2
    }
   },
   {
    "alias": "Ekko",
    "early": {
-    "games": 4106,
-    "wins": 2135,
-    "winrate": 52.0
+    "games": 4134,
+    "wins": 2155,
+    "winrate": 52.1
    },
    "mid": {
-    "games": 23355,
-    "wins": 11869,
+    "games": 23539,
+    "wins": 11957,
     "winrate": 50.8
    },
    "late": {
-    "games": 4554,
-    "wins": 2232,
-    "winrate": 49.0
+    "games": 4582,
+    "wins": 2249,
+    "winrate": 49.1
    }
   },
   {
    "alias": "Elise",
    "early": {
-    "games": 2230,
-    "wins": 1209,
-    "winrate": 54.2
+    "games": 2239,
+    "wins": 1210,
+    "winrate": 54.0
    },
    "mid": {
-    "games": 11159,
-    "wins": 5584,
-    "winrate": 50.0
+    "games": 11228,
+    "wins": 5620,
+    "winrate": 50.1
    },
    "late": {
-    "games": 1667,
-    "wins": 795,
+    "games": 1681,
+    "wins": 801,
     "winrate": 47.7
    }
   },
   {
    "alias": "Evelynn",
    "early": {
-    "games": 917,
-    "wins": 502,
-    "winrate": 54.7
+    "games": 922,
+    "wins": 505,
+    "winrate": 54.8
    },
    "mid": {
-    "games": 5824,
-    "wins": 2890,
+    "games": 5865,
+    "wins": 2910,
     "winrate": 49.6
    },
    "late": {
-    "games": 1393,
-    "wins": 734,
+    "games": 1400,
+    "wins": 738,
     "winrate": 52.7
    }
   },
   {
    "alias": "Ezreal",
    "early": {
-    "games": 7954,
-    "wins": 3608,
-    "winrate": 45.4
+    "games": 8011,
+    "wins": 3631,
+    "winrate": 45.3
    },
    "mid": {
-    "games": 39126,
-    "wins": 18380,
+    "games": 39455,
+    "wins": 18541,
     "winrate": 47.0
    },
    "late": {
-    "games": 7836,
-    "wins": 3507,
+    "games": 7887,
+    "wins": 3533,
     "winrate": 44.8
    }
   },
   {
    "alias": "FiddleSticks",
    "early": {
-    "games": 1259,
-    "wins": 660,
-    "winrate": 52.4
+    "games": 1262,
+    "wins": 662,
+    "winrate": 52.5
    },
    "mid": {
-    "games": 7560,
-    "wins": 3870,
+    "games": 7606,
+    "wins": 3898,
     "winrate": 51.2
    },
    "late": {
-    "games": 1788,
-    "wins": 886,
-    "winrate": 49.6
+    "games": 1796,
+    "wins": 889,
+    "winrate": 49.5
    }
   },
   {
    "alias": "Fiora",
    "early": {
-    "games": 2631,
-    "wins": 1407,
-    "winrate": 53.5
+    "games": 2649,
+    "wins": 1419,
+    "winrate": 53.6
    },
    "mid": {
-    "games": 13089,
-    "wins": 6689,
+    "games": 13180,
+    "wins": 6735,
     "winrate": 51.1
    },
    "late": {
-    "games": 2087,
-    "wins": 1085,
-    "winrate": 52.0
+    "games": 2096,
+    "wins": 1091,
+    "winrate": 52.1
    }
   },
   {
    "alias": "Fizz",
    "early": {
-    "games": 2100,
-    "wins": 1173,
-    "winrate": 55.9
+    "games": 2113,
+    "wins": 1179,
+    "winrate": 55.8
    },
    "mid": {
-    "games": 12250,
-    "wins": 6394,
+    "games": 12343,
+    "wins": 6445,
     "winrate": 52.2
    },
    "late": {
-    "games": 2800,
-    "wins": 1395,
-    "winrate": 49.8
+    "games": 2820,
+    "wins": 1409,
+    "winrate": 50.0
    }
   },
   {
    "alias": "Galio",
    "early": {
-    "games": 3978,
-    "wins": 1887,
+    "games": 4008,
+    "wins": 1900,
     "winrate": 47.4
    },
    "mid": {
-    "games": 20304,
-    "wins": 10323,
+    "games": 20488,
+    "wins": 10416,
     "winrate": 50.8
    },
    "late": {
-    "games": 3509,
-    "wins": 1881,
-    "winrate": 53.6
+    "games": 3533,
+    "wins": 1896,
+    "winrate": 53.7
    }
   },
   {
    "alias": "Gangplank",
    "early": {
-    "games": 2263,
-    "wins": 1170,
-    "winrate": 51.7
+    "games": 2272,
+    "wins": 1176,
+    "winrate": 51.8
    },
    "mid": {
-    "games": 12647,
-    "wins": 6416,
-    "winrate": 50.7
+    "games": 12740,
+    "wins": 6468,
+    "winrate": 50.8
    },
    "late": {
-    "games": 2832,
-    "wins": 1425,
-    "winrate": 50.3
+    "games": 2846,
+    "wins": 1434,
+    "winrate": 50.4
    }
   },
   {
    "alias": "Garen",
    "early": {
-    "games": 2703,
-    "wins": 1398,
+    "games": 2716,
+    "wins": 1405,
     "winrate": 51.7
    },
    "mid": {
-    "games": 17378,
-    "wins": 8905,
+    "games": 17488,
+    "wins": 8961,
     "winrate": 51.2
    },
    "late": {
-    "games": 4402,
-    "wins": 2146,
+    "games": 4425,
+    "wins": 2158,
     "winrate": 48.8
    }
   },
   {
    "alias": "Gnar",
    "early": {
-    "games": 2059,
-    "wins": 951,
-    "winrate": 46.2
+    "games": 2069,
+    "wins": 957,
+    "winrate": 46.3
    },
    "mid": {
-    "games": 10074,
-    "wins": 4817,
-    "winrate": 47.8
+    "games": 10143,
+    "wins": 4854,
+    "winrate": 47.9
    },
    "late": {
-    "games": 1784,
-    "wins": 834,
-    "winrate": 46.7
+    "games": 1794,
+    "wins": 841,
+    "winrate": 46.9
    }
   },
   {
    "alias": "Gragas",
    "early": {
-    "games": 1593,
-    "wins": 784,
-    "winrate": 49.2
+    "games": 1606,
+    "wins": 791,
+    "winrate": 49.3
    },
    "mid": {
-    "games": 9671,
-    "wins": 4827,
+    "games": 9733,
+    "wins": 4856,
     "winrate": 49.9
    },
    "late": {
-    "games": 1720,
-    "wins": 817,
+    "games": 1732,
+    "wins": 822,
     "winrate": 47.5
    }
   },
   {
    "alias": "Graves",
    "early": {
-    "games": 3769,
-    "wins": 1766,
-    "winrate": 46.9
+    "games": 3790,
+    "wins": 1780,
+    "winrate": 47.0
    },
    "mid": {
-    "games": 20328,
-    "wins": 10034,
-    "winrate": 49.4
+    "games": 20439,
+    "wins": 10085,
+    "winrate": 49.3
    },
    "late": {
-    "games": 3620,
-    "wins": 1838,
+    "games": 3639,
+    "wins": 1849,
     "winrate": 50.8
    }
   },
   {
    "alias": "Gwen",
    "early": {
-    "games": 1932,
-    "wins": 880,
+    "games": 1951,
+    "wins": 887,
     "winrate": 45.5
    },
    "mid": {
-    "games": 11847,
-    "wins": 5944,
-    "winrate": 50.2
+    "games": 11961,
+    "wins": 5997,
+    "winrate": 50.1
    },
    "late": {
-    "games": 2157,
-    "wins": 1184,
-    "winrate": 54.9
+    "games": 2173,
+    "wins": 1190,
+    "winrate": 54.8
    }
   },
   {
    "alias": "Hecarim",
    "early": {
-    "games": 2760,
-    "wins": 1502,
+    "games": 2772,
+    "wins": 1508,
     "winrate": 54.4
    },
    "mid": {
-    "games": 13933,
-    "wins": 6828,
+    "games": 14035,
+    "wins": 6884,
     "winrate": 49.0
    },
    "late": {
-    "games": 1928,
-    "wins": 909,
-    "winrate": 47.1
+    "games": 1942,
+    "wins": 913,
+    "winrate": 47.0
    }
   },
   {
    "alias": "Heimerdinger",
    "early": {
-    "games": 1132,
-    "wins": 625,
+    "games": 1136,
+    "wins": 627,
     "winrate": 55.2
    },
    "mid": {
-    "games": 6624,
-    "wins": 3291,
+    "games": 6673,
+    "wins": 3319,
     "winrate": 49.7
    },
    "late": {
-    "games": 1966,
-    "wins": 965,
-    "winrate": 49.1
+    "games": 1977,
+    "wins": 972,
+    "winrate": 49.2
    }
   },
   {
    "alias": "Hwei",
    "early": {
-    "games": 2296,
-    "wins": 1167,
-    "winrate": 50.8
+    "games": 2311,
+    "wins": 1176,
+    "winrate": 50.9
    },
    "mid": {
-    "games": 13935,
-    "wins": 7133,
+    "games": 14026,
+    "wins": 7180,
     "winrate": 51.2
    },
    "late": {
-    "games": 3388,
-    "wins": 1599,
+    "games": 3415,
+    "wins": 1613,
     "winrate": 47.2
    }
   },
   {
    "alias": "Illaoi",
    "early": {
-    "games": 1232,
-    "wins": 737,
-    "winrate": 59.8
+    "games": 1236,
+    "wins": 740,
+    "winrate": 59.9
    },
    "mid": {
-    "games": 7306,
-    "wins": 3781,
+    "games": 7353,
+    "wins": 3807,
     "winrate": 51.8
    },
    "late": {
-    "games": 2129,
-    "wins": 1026,
-    "winrate": 48.2
+    "games": 2146,
+    "wins": 1036,
+    "winrate": 48.3
    }
   },
   {
    "alias": "Irelia",
    "early": {
-    "games": 3380,
-    "wins": 1810,
-    "winrate": 53.6
+    "games": 3394,
+    "wins": 1817,
+    "winrate": 53.5
    },
    "mid": {
-    "games": 17247,
-    "wins": 8548,
-    "winrate": 49.6
+    "games": 17353,
+    "wins": 8583,
+    "winrate": 49.5
    },
    "late": {
-    "games": 3022,
-    "wins": 1380,
-    "winrate": 45.7
+    "games": 3036,
+    "wins": 1385,
+    "winrate": 45.6
    }
   },
   {
    "alias": "Ivern",
    "early": {
-    "games": 945,
-    "wins": 482,
+    "games": 956,
+    "wins": 488,
     "winrate": 51.0
    },
    "mid": {
-    "games": 5302,
-    "wins": 2768,
+    "games": 5362,
+    "wins": 2800,
     "winrate": 52.2
    },
    "late": {
-    "games": 856,
-    "wins": 443,
-    "winrate": 51.8
+    "games": 861,
+    "wins": 445,
+    "winrate": 51.7
    }
   },
   {
    "alias": "Janna",
    "early": {
-    "games": 2040,
-    "wins": 1040,
+    "games": 2047,
+    "wins": 1043,
     "winrate": 51.0
    },
    "mid": {
-    "games": 12213,
-    "wins": 6326,
+    "games": 12286,
+    "wins": 6369,
     "winrate": 51.8
    },
    "late": {
-    "games": 1941,
-    "wins": 1034,
-    "winrate": 53.3
+    "games": 1950,
+    "wins": 1037,
+    "winrate": 53.2
    }
   },
   {
    "alias": "JarvanIV",
    "early": {
-    "games": 3783,
-    "wins": 1846,
-    "winrate": 48.8
+    "games": 3808,
+    "wins": 1856,
+    "winrate": 48.7
    },
    "mid": {
-    "games": 20011,
-    "wins": 9793,
-    "winrate": 48.9
+    "games": 20164,
+    "wins": 9882,
+    "winrate": 49.0
    },
    "late": {
-    "games": 3325,
-    "wins": 1624,
-    "winrate": 48.8
+    "games": 3349,
+    "wins": 1638,
+    "winrate": 48.9
    }
   },
   {
    "alias": "Jax",
    "early": {
-    "games": 4086,
-    "wins": 2063,
-    "winrate": 50.5
+    "games": 4112,
+    "wins": 2074,
+    "winrate": 50.4
    },
    "mid": {
-    "games": 19909,
-    "wins": 9993,
+    "games": 20042,
+    "wins": 10052,
     "winrate": 50.2
    },
    "late": {
-    "games": 3764,
-    "wins": 1888,
-    "winrate": 50.2
+    "games": 3790,
+    "wins": 1899,
+    "winrate": 50.1
    }
   },
   {
    "alias": "Jayce",
    "early": {
-    "games": 6241,
-    "wins": 2894,
-    "winrate": 46.4
+    "games": 6275,
+    "wins": 2906,
+    "winrate": 46.3
    },
    "mid": {
-    "games": 28964,
-    "wins": 13968,
-    "winrate": 48.2
+    "games": 29137,
+    "wins": 14063,
+    "winrate": 48.3
    },
    "late": {
-    "games": 4499,
-    "wins": 2127,
+    "games": 4541,
+    "wins": 2148,
     "winrate": 47.3
    }
   },
   {
    "alias": "Jhin",
    "early": {
-    "games": 8850,
-    "wins": 4533,
+    "games": 8900,
+    "wins": 4557,
     "winrate": 51.2
    },
    "mid": {
-    "games": 46676,
-    "wins": 22833,
+    "games": 46992,
+    "wins": 22978,
     "winrate": 48.9
    },
    "late": {
-    "games": 9831,
-    "wins": 4900,
+    "games": 9900,
+    "wins": 4932,
     "winrate": 49.8
    }
   },
   {
    "alias": "Jinx",
    "early": {
-    "games": 4347,
-    "wins": 2079,
+    "games": 4365,
+    "wins": 2086,
     "winrate": 47.8
    },
    "mid": {
-    "games": 27266,
-    "wins": 14081,
+    "games": 27381,
+    "wins": 14135,
     "winrate": 51.6
    },
    "late": {
-    "games": 5650,
-    "wins": 2927,
+    "games": 5675,
+    "wins": 2940,
     "winrate": 51.8
    }
   },
   {
    "alias": "KSante",
    "early": {
-    "games": 3223,
-    "wins": 1695,
-    "winrate": 52.6
+    "games": 3233,
+    "wins": 1698,
+    "winrate": 52.5
    },
    "mid": {
-    "games": 14919,
-    "wins": 7031,
+    "games": 15011,
+    "wins": 7075,
     "winrate": 47.1
    },
    "late": {
-    "games": 2289,
-    "wins": 1094,
+    "games": 2306,
+    "wins": 1103,
     "winrate": 47.8
    }
   },
   {
    "alias": "Kaisa",
    "early": {
-    "games": 7636,
-    "wins": 3689,
+    "games": 7665,
+    "wins": 3701,
     "winrate": 48.3
    },
    "mid": {
-    "games": 42743,
-    "wins": 21025,
+    "games": 42940,
+    "wins": 21109,
     "winrate": 49.2
    },
    "late": {
-    "games": 7646,
-    "wins": 3572,
+    "games": 7676,
+    "wins": 3587,
     "winrate": 46.7
    }
   },
   {
    "alias": "Kalista",
    "early": {
-    "games": 2994,
-    "wins": 1416,
+    "games": 3011,
+    "wins": 1425,
     "winrate": 47.3
    },
    "mid": {
-    "games": 12969,
-    "wins": 6473,
-    "winrate": 49.9
+    "games": 13054,
+    "wins": 6525,
+    "winrate": 50.0
    },
    "late": {
-    "games": 1550,
-    "wins": 725,
-    "winrate": 46.8
+    "games": 1560,
+    "wins": 731,
+    "winrate": 46.9
    }
   },
   {
    "alias": "Karma",
    "early": {
-    "games": 3243,
-    "wins": 1594,
-    "winrate": 49.2
+    "games": 3259,
+    "wins": 1601,
+    "winrate": 49.1
    },
    "mid": {
-    "games": 17176,
-    "wins": 8212,
+    "games": 17298,
+    "wins": 8265,
     "winrate": 47.8
    },
    "late": {
-    "games": 2864,
-    "wins": 1376,
+    "games": 2889,
+    "wins": 1388,
     "winrate": 48.0
    }
   },
   {
    "alias": "Karthus",
    "early": {
-    "games": 1707,
-    "wins": 907,
-    "winrate": 53.1
+    "games": 1718,
+    "wins": 915,
+    "winrate": 53.3
    },
    "mid": {
-    "games": 9178,
-    "wins": 4680,
+    "games": 9237,
+    "wins": 4713,
     "winrate": 51.0
    },
    "late": {
-    "games": 2053,
-    "wins": 1021,
-    "winrate": 49.7
+    "games": 2067,
+    "wins": 1029,
+    "winrate": 49.8
    }
   },
   {
    "alias": "Kassadin",
    "early": {
-    "games": 1014,
-    "wins": 480,
-    "winrate": 47.3
+    "games": 1019,
+    "wins": 483,
+    "winrate": 47.4
    },
    "mid": {
-    "games": 6440,
-    "wins": 3132,
-    "winrate": 48.6
+    "games": 6489,
+    "wins": 3159,
+    "winrate": 48.7
    },
    "late": {
-    "games": 1010,
-    "wins": 542,
-    "winrate": 53.7
+    "games": 1013,
+    "wins": 545,
+    "winrate": 53.8
    }
   },
   {
    "alias": "Katarina",
    "early": {
-    "games": 3129,
-    "wins": 1810,
+    "games": 3145,
+    "wins": 1818,
     "winrate": 57.8
    },
    "mid": {
-    "games": 17038,
-    "wins": 8543,
+    "games": 17143,
+    "wins": 8588,
     "winrate": 50.1
    },
    "late": {
-    "games": 3044,
-    "wins": 1462,
-    "winrate": 48.0
+    "games": 3062,
+    "wins": 1472,
+    "winrate": 48.1
    }
   },
   {
    "alias": "Kayle",
    "early": {
-    "games": 1062,
-    "wins": 478,
-    "winrate": 45.0
+    "games": 1069,
+    "wins": 482,
+    "winrate": 45.1
    },
    "mid": {
-    "games": 7082,
-    "wins": 3505,
+    "games": 7136,
+    "wins": 3534,
     "winrate": 49.5
    },
    "late": {
-    "games": 1439,
-    "wins": 847,
-    "winrate": 58.9
+    "games": 1448,
+    "wins": 854,
+    "winrate": 59.0
    }
   },
   {
    "alias": "Kayn",
    "early": {
-    "games": 2194,
-    "wins": 1042,
+    "games": 2200,
+    "wins": 1045,
     "winrate": 47.5
    },
    "mid": {
-    "games": 13996,
-    "wins": 6977,
+    "games": 14077,
+    "wins": 7011,
     "winrate": 49.8
    },
    "late": {
-    "games": 3720,
-    "wins": 1837,
+    "games": 3740,
+    "wins": 1848,
     "winrate": 49.4
    }
   },
   {
    "alias": "Kennen",
    "early": {
-    "games": 1595,
-    "wins": 818,
+    "games": 1603,
+    "wins": 822,
     "winrate": 51.3
    },
    "mid": {
-    "games": 7881,
-    "wins": 3980,
+    "games": 7965,
+    "wins": 4025,
     "winrate": 50.5
    },
    "late": {
-    "games": 1389,
-    "wins": 720,
-    "winrate": 51.8
+    "games": 1401,
+    "wins": 727,
+    "winrate": 51.9
    }
   },
   {
    "alias": "Khazix",
    "early": {
-    "games": 2556,
-    "wins": 1196,
+    "games": 2567,
+    "wins": 1202,
     "winrate": 46.8
    },
    "mid": {
-    "games": 15083,
-    "wins": 7319,
+    "games": 15163,
+    "wins": 7358,
     "winrate": 48.5
    },
    "late": {
-    "games": 2835,
-    "wins": 1401,
+    "games": 2844,
+    "wins": 1405,
     "winrate": 49.4
    }
   },
   {
    "alias": "Kindred",
    "early": {
-    "games": 2054,
-    "wins": 1061,
-    "winrate": 51.7
+    "games": 2071,
+    "wins": 1069,
+    "winrate": 51.6
    },
    "mid": {
-    "games": 9125,
-    "wins": 4646,
-    "winrate": 50.9
+    "games": 9195,
+    "wins": 4685,
+    "winrate": 51.0
    },
    "late": {
-    "games": 1530,
-    "wins": 753,
-    "winrate": 49.2
+    "games": 1543,
+    "wins": 760,
+    "winrate": 49.3
    }
   },
   {
    "alias": "Kled",
    "early": {
-    "games": 1096,
-    "wins": 612,
-    "winrate": 55.8
+    "games": 1104,
+    "wins": 615,
+    "winrate": 55.7
    },
    "mid": {
-    "games": 5794,
-    "wins": 2985,
+    "games": 5822,
+    "wins": 2996,
     "winrate": 51.5
    },
    "late": {
-    "games": 964,
-    "wins": 476,
+    "games": 968,
+    "wins": 478,
     "winrate": 49.4
    }
   },
   {
    "alias": "KogMaw",
    "early": {
-    "games": 1353,
-    "wins": 673,
-    "winrate": 49.7
+    "games": 1359,
+    "wins": 678,
+    "winrate": 49.9
    },
    "mid": {
-    "games": 8686,
-    "wins": 4430,
+    "games": 8742,
+    "wins": 4457,
     "winrate": 51.0
    },
    "late": {
-    "games": 1910,
-    "wins": 963,
-    "winrate": 50.4
+    "games": 1922,
+    "wins": 970,
+    "winrate": 50.5
    }
   },
   {
    "alias": "Leblanc",
    "early": {
-    "games": 2768,
-    "wins": 1604,
-    "winrate": 57.9
+    "games": 2783,
+    "wins": 1613,
+    "winrate": 58.0
    },
    "mid": {
-    "games": 14839,
-    "wins": 7456,
-    "winrate": 50.2
+    "games": 14910,
+    "wins": 7501,
+    "winrate": 50.3
    },
    "late": {
-    "games": 3178,
-    "wins": 1516,
+    "games": 3199,
+    "wins": 1527,
     "winrate": 47.7
    }
   },
   {
    "alias": "LeeSin",
    "early": {
-    "games": 7854,
-    "wins": 4120,
+    "games": 7905,
+    "wins": 4149,
     "winrate": 52.5
    },
    "mid": {
-    "games": 35997,
-    "wins": 17658,
+    "games": 36233,
+    "wins": 17775,
     "winrate": 49.1
    },
    "late": {
-    "games": 5692,
-    "wins": 2689,
+    "games": 5732,
+    "wins": 2706,
     "winrate": 47.2
    }
   },
   {
    "alias": "Leona",
    "early": {
-    "games": 4379,
-    "wins": 2272,
+    "games": 4395,
+    "wins": 2283,
     "winrate": 51.9
    },
    "mid": {
-    "games": 23870,
-    "wins": 12278,
-    "winrate": 51.4
+    "games": 23998,
+    "wins": 12349,
+    "winrate": 51.5
    },
    "late": {
-    "games": 4907,
-    "wins": 2519,
+    "games": 4929,
+    "wins": 2529,
     "winrate": 51.3
    }
   },
   {
    "alias": "Lillia",
    "early": {
-    "games": 2129,
-    "wins": 1117,
+    "games": 2149,
+    "wins": 1128,
     "winrate": 52.5
    },
    "mid": {
-    "games": 12224,
-    "wins": 6363,
-    "winrate": 52.1
+    "games": 12315,
+    "wins": 6399,
+    "winrate": 52.0
    },
    "late": {
-    "games": 2589,
-    "wins": 1297,
+    "games": 2605,
+    "wins": 1305,
     "winrate": 50.1
    }
   },
   {
    "alias": "Lissandra",
    "early": {
-    "games": 2234,
-    "wins": 1133,
-    "winrate": 50.7
+    "games": 2245,
+    "wins": 1141,
+    "winrate": 50.8
    },
    "mid": {
-    "games": 11536,
-    "wins": 5880,
-    "winrate": 51.0
+    "games": 11604,
+    "wins": 5908,
+    "winrate": 50.9
    },
    "late": {
-    "games": 2052,
-    "wins": 1015,
+    "games": 2061,
+    "wins": 1021,
     "winrate": 49.5
    }
   },
   {
    "alias": "Locke",
    "early": {
-    "games": 4870,
-    "wins": 2773,
+    "games": 4890,
+    "wins": 2780,
     "winrate": 56.9
    },
    "mid": {
-    "games": 22668,
-    "wins": 10397,
+    "games": 22771,
+    "wins": 10446,
     "winrate": 45.9
    },
    "late": {
-    "games": 3722,
-    "wins": 1681,
-    "winrate": 45.2
+    "games": 3740,
+    "wins": 1693,
+    "winrate": 45.3
    }
   },
   {
    "alias": "Lucian",
    "early": {
-    "games": 3691,
-    "wins": 1793,
+    "games": 3710,
+    "wins": 1803,
     "winrate": 48.6
    },
    "mid": {
-    "games": 18559,
-    "wins": 8796,
+    "games": 18673,
+    "wins": 8847,
     "winrate": 47.4
    },
    "late": {
-    "games": 3341,
-    "wins": 1662,
+    "games": 3352,
+    "wins": 1667,
     "winrate": 49.7
    }
   },
   {
    "alias": "Lulu",
    "early": {
-    "games": 5162,
-    "wins": 2448,
-    "winrate": 47.4
+    "games": 5193,
+    "wins": 2468,
+    "winrate": 47.5
    },
    "mid": {
-    "games": 27480,
-    "wins": 13683,
+    "games": 27664,
+    "wins": 13781,
     "winrate": 49.8
    },
    "late": {
-    "games": 3802,
-    "wins": 1997,
+    "games": 3830,
+    "wins": 2012,
     "winrate": 52.5
    }
   },
   {
    "alias": "Lux",
    "early": {
-    "games": 4091,
-    "wins": 2167,
+    "games": 4114,
+    "wins": 2179,
     "winrate": 53.0
    },
    "mid": {
-    "games": 24554,
-    "wins": 12449,
+    "games": 24711,
+    "wins": 12536,
     "winrate": 50.7
    },
    "late": {
-    "games": 8081,
-    "wins": 3849,
+    "games": 8133,
+    "wins": 3874,
     "winrate": 47.6
    }
   },
   {
    "alias": "Malphite",
    "early": {
-    "games": 3285,
-    "wins": 1627,
+    "games": 3304,
+    "wins": 1636,
     "winrate": 49.5
    },
    "mid": {
-    "games": 20187,
-    "wins": 10137,
+    "games": 20328,
+    "wins": 10206,
     "winrate": 50.2
    },
    "late": {
-    "games": 4552,
-    "wins": 2265,
-    "winrate": 49.8
+    "games": 4579,
+    "wins": 2274,
+    "winrate": 49.7
    }
   },
   {
    "alias": "Malzahar",
    "early": {
-    "games": 1807,
-    "wins": 817,
+    "games": 1817,
+    "wins": 821,
     "winrate": 45.2
    },
    "mid": {
-    "games": 12254,
-    "wins": 6244,
-    "winrate": 51.0
+    "games": 12312,
+    "wins": 6270,
+    "winrate": 50.9
    },
    "late": {
-    "games": 3462,
-    "wins": 1748,
-    "winrate": 50.5
+    "games": 3487,
+    "wins": 1758,
+    "winrate": 50.4
    }
   },
   {
    "alias": "Maokai",
    "early": {
-    "games": 1518,
-    "wins": 722,
+    "games": 1526,
+    "wins": 727,
     "winrate": 47.6
    },
    "mid": {
-    "games": 8024,
-    "wins": 4124,
+    "games": 8076,
+    "wins": 4151,
     "winrate": 51.4
    },
    "late": {
-    "games": 1558,
-    "wins": 824,
+    "games": 1566,
+    "wins": 828,
     "winrate": 52.9
    }
   },
   {
    "alias": "MasterYi",
    "early": {
-    "games": 2695,
-    "wins": 1338,
+    "games": 2708,
+    "wins": 1343,
     "winrate": 49.6
    },
    "mid": {
-    "games": 15549,
-    "wins": 7721,
+    "games": 15637,
+    "wins": 7765,
     "winrate": 49.7
    },
    "late": {
-    "games": 3634,
-    "wins": 1862,
-    "winrate": 51.2
+    "games": 3646,
+    "wins": 1869,
+    "winrate": 51.3
    }
   },
   {
    "alias": "Mel",
    "early": {
-    "games": 2132,
-    "wins": 1097,
-    "winrate": 51.5
+    "games": 2147,
+    "wins": 1104,
+    "winrate": 51.4
    },
    "mid": {
-    "games": 12276,
-    "wins": 5712,
-    "winrate": 46.5
+    "games": 12371,
+    "wins": 5760,
+    "winrate": 46.6
    },
    "late": {
-    "games": 3737,
-    "wins": 1696,
-    "winrate": 45.4
+    "games": 3762,
+    "wins": 1712,
+    "winrate": 45.5
    }
   },
   {
    "alias": "Milio",
    "early": {
-    "games": 1529,
-    "wins": 704,
-    "winrate": 46.0
+    "games": 1539,
+    "wins": 710,
+    "winrate": 46.1
    },
    "mid": {
-    "games": 9759,
-    "wins": 4824,
+    "games": 9808,
+    "wins": 4850,
     "winrate": 49.4
    },
    "late": {
-    "games": 1839,
-    "wins": 1007,
+    "games": 1845,
+    "wins": 1011,
     "winrate": 54.8
    }
   },
   {
    "alias": "MissFortune",
    "early": {
-    "games": 3712,
-    "wins": 1918,
+    "games": 3726,
+    "wins": 1928,
     "winrate": 51.7
    },
    "mid": {
-    "games": 21766,
-    "wins": 10744,
+    "games": 21924,
+    "wins": 10824,
     "winrate": 49.4
    },
    "late": {
-    "games": 6758,
-    "wins": 3509,
+    "games": 6805,
+    "wins": 3534,
     "winrate": 51.9
    }
   },
   {
    "alias": "MonkeyKing",
    "early": {
-    "games": 2831,
-    "wins": 1364,
-    "winrate": 48.2
+    "games": 2840,
+    "wins": 1371,
+    "winrate": 48.3
    },
    "mid": {
-    "games": 16883,
-    "wins": 8680,
+    "games": 16965,
+    "wins": 8722,
     "winrate": 51.4
    },
    "late": {
-    "games": 3634,
-    "wins": 1799,
+    "games": 3651,
+    "wins": 1806,
     "winrate": 49.5
    }
   },
   {
    "alias": "Mordekaiser",
    "early": {
-    "games": 2258,
-    "wins": 1098,
-    "winrate": 48.6
+    "games": 2272,
+    "wins": 1102,
+    "winrate": 48.5
    },
    "mid": {
-    "games": 13372,
-    "wins": 6686,
+    "games": 13470,
+    "wins": 6733,
     "winrate": 50.0
    },
    "late": {
-    "games": 3915,
-    "wins": 1987,
-    "winrate": 50.8
+    "games": 3936,
+    "wins": 1997,
+    "winrate": 50.7
    }
   },
   {
    "alias": "Morgana",
    "early": {
-    "games": 2122,
-    "wins": 1106,
+    "games": 2133,
+    "wins": 1112,
     "winrate": 52.1
    },
    "mid": {
-    "games": 12384,
-    "wins": 6254,
-    "winrate": 50.5
+    "games": 12451,
+    "wins": 6294,
+    "winrate": 50.6
    },
    "late": {
-    "games": 4064,
-    "wins": 1980,
-    "winrate": 48.7
+    "games": 4088,
+    "wins": 1993,
+    "winrate": 48.8
    }
   },
   {
    "alias": "Naafiri",
    "early": {
-    "games": 3024,
-    "wins": 1479,
+    "games": 3053,
+    "wins": 1492,
     "winrate": 48.9
    },
    "mid": {
-    "games": 15217,
-    "wins": 7493,
+    "games": 15325,
+    "wins": 7543,
     "winrate": 49.2
    },
    "late": {
-    "games": 2932,
-    "wins": 1478,
-    "winrate": 50.4
+    "games": 2954,
+    "wins": 1486,
+    "winrate": 50.3
    }
   },
   {
    "alias": "Nami",
    "early": {
-    "games": 2501,
-    "wins": 1169,
-    "winrate": 46.7
+    "games": 2522,
+    "wins": 1183,
+    "winrate": 46.9
    },
    "mid": {
-    "games": 17722,
-    "wins": 9008,
+    "games": 17885,
+    "wins": 9086,
     "winrate": 50.8
    },
    "late": {
-    "games": 3308,
-    "wins": 1687,
-    "winrate": 51.0
+    "games": 3343,
+    "wins": 1699,
+    "winrate": 50.8
    }
   },
   {
    "alias": "Nasus",
    "early": {
-    "games": 2746,
-    "wins": 1396,
-    "winrate": 50.8
+    "games": 2754,
+    "wins": 1402,
+    "winrate": 50.9
    },
    "mid": {
-    "games": 16060,
-    "wins": 7998,
+    "games": 16122,
+    "wins": 8027,
     "winrate": 49.8
    },
    "late": {
-    "games": 3485,
-    "wins": 1830,
+    "games": 3496,
+    "wins": 1836,
     "winrate": 52.5
    }
   },
   {
    "alias": "Nautilus",
    "early": {
-    "games": 7619,
-    "wins": 3616,
-    "winrate": 47.5
+    "games": 7660,
+    "wins": 3633,
+    "winrate": 47.4
    },
    "mid": {
-    "games": 38928,
-    "wins": 19137,
+    "games": 39163,
+    "wins": 19250,
     "winrate": 49.2
    },
    "late": {
-    "games": 6201,
-    "wins": 3140,
-    "winrate": 50.6
+    "games": 6244,
+    "wins": 3167,
+    "winrate": 50.7
    }
   },
   {
    "alias": "Neeko",
    "early": {
-    "games": 1874,
-    "wins": 930,
+    "games": 1882,
+    "wins": 934,
     "winrate": 49.6
    },
    "mid": {
-    "games": 9880,
-    "wins": 4936,
+    "games": 9967,
+    "wins": 4981,
     "winrate": 50.0
    },
    "late": {
-    "games": 1977,
-    "wins": 993,
-    "winrate": 50.2
+    "games": 1994,
+    "wins": 998,
+    "winrate": 50.1
    }
   },
   {
    "alias": "Nidalee",
    "early": {
-    "games": 3588,
-    "wins": 1949,
-    "winrate": 54.3
+    "games": 3606,
+    "wins": 1964,
+    "winrate": 54.5
    },
    "mid": {
-    "games": 13113,
-    "wins": 6859,
-    "winrate": 52.3
+    "games": 13189,
+    "wins": 6886,
+    "winrate": 52.2
    },
    "late": {
-    "games": 1785,
-    "wins": 855,
-    "winrate": 47.9
+    "games": 1791,
+    "wins": 859,
+    "winrate": 48.0
    }
   },
   {
    "alias": "Nilah",
    "early": {
-    "games": 419,
-    "wins": 220,
-    "winrate": 52.5
+    "games": 422,
+    "wins": 222,
+    "winrate": 52.6
    },
    "mid": {
-    "games": 2636,
-    "wins": 1291,
-    "winrate": 49.0
+    "games": 2653,
+    "wins": 1297,
+    "winrate": 48.9
    },
    "late": {
-    "games": 450,
-    "wins": 254,
-    "winrate": 56.4
+    "games": 452,
+    "wins": 256,
+    "winrate": 56.6
    }
   },
   {
    "alias": "Nocturne",
    "early": {
-    "games": 1927,
-    "wins": 973,
+    "games": 1936,
+    "wins": 978,
     "winrate": 50.5
    },
    "mid": {
-    "games": 11795,
-    "wins": 5869,
-    "winrate": 49.8
+    "games": 11895,
+    "wins": 5917,
+    "winrate": 49.7
    },
    "late": {
-    "games": 3023,
-    "wins": 1421,
+    "games": 3044,
+    "wins": 1430,
     "winrate": 47.0
    }
   },
   {
    "alias": "Nunu",
    "early": {
-    "games": 1242,
-    "wins": 700,
-    "winrate": 56.4
+    "games": 1247,
+    "wins": 702,
+    "winrate": 56.3
    },
    "mid": {
-    "games": 7171,
-    "wins": 3516,
+    "games": 7211,
+    "wins": 3536,
     "winrate": 49.0
    },
    "late": {
-    "games": 1334,
-    "wins": 640,
-    "winrate": 48.0
+    "games": 1343,
+    "wins": 643,
+    "winrate": 47.9
    }
   },
   {
    "alias": "Olaf",
    "early": {
-    "games": 3666,
-    "wins": 1862,
-    "winrate": 50.8
+    "games": 3689,
+    "wins": 1877,
+    "winrate": 50.9
    },
    "mid": {
-    "games": 15290,
-    "wins": 7753,
+    "games": 15393,
+    "wins": 7806,
     "winrate": 50.7
    },
    "late": {
-    "games": 2464,
-    "wins": 1212,
-    "winrate": 49.2
+    "games": 2483,
+    "wins": 1220,
+    "winrate": 49.1
    }
   },
   {
    "alias": "Orianna",
    "early": {
-    "games": 2857,
-    "wins": 1261,
-    "winrate": 44.1
+    "games": 2874,
+    "wins": 1270,
+    "winrate": 44.2
    },
    "mid": {
-    "games": 13430,
-    "wins": 6711,
-    "winrate": 50.0
+    "games": 13549,
+    "wins": 6762,
+    "winrate": 49.9
    },
    "late": {
-    "games": 2274,
-    "wins": 1131,
-    "winrate": 49.7
+    "games": 2292,
+    "wins": 1137,
+    "winrate": 49.6
    }
   },
   {
    "alias": "Ornn",
    "early": {
-    "games": 1344,
-    "wins": 596,
-    "winrate": 44.3
+    "games": 1352,
+    "wins": 600,
+    "winrate": 44.4
    },
    "mid": {
-    "games": 9372,
-    "wins": 4649,
+    "games": 9435,
+    "wins": 4678,
     "winrate": 49.6
    },
    "late": {
-    "games": 1701,
-    "wins": 990,
-    "winrate": 58.2
+    "games": 1709,
+    "wins": 993,
+    "winrate": 58.1
    }
   },
   {
    "alias": "Pantheon",
    "early": {
-    "games": 4905,
-    "wins": 2527,
-    "winrate": 51.5
+    "games": 4928,
+    "wins": 2535,
+    "winrate": 51.4
    },
    "mid": {
-    "games": 25732,
-    "wins": 12558,
+    "games": 25924,
+    "wins": 12658,
     "winrate": 48.8
    },
    "late": {
-    "games": 5029,
-    "wins": 2503,
+    "games": 5057,
+    "wins": 2517,
     "winrate": 49.8
    }
   },
   {
    "alias": "Poppy",
    "early": {
-    "games": 2182,
-    "wins": 1150,
+    "games": 2201,
+    "wins": 1160,
     "winrate": 52.7
    },
    "mid": {
-    "games": 10809,
-    "wins": 5542,
+    "games": 10891,
+    "wins": 5585,
     "winrate": 51.3
    },
    "late": {
-    "games": 1990,
-    "wins": 1005,
+    "games": 2006,
+    "wins": 1013,
     "winrate": 50.5
    }
   },
   {
    "alias": "Pyke",
    "early": {
-    "games": 3063,
-    "wins": 1656,
-    "winrate": 54.1
+    "games": 3074,
+    "wins": 1665,
+    "winrate": 54.2
    },
    "mid": {
-    "games": 16369,
-    "wins": 7891,
+    "games": 16476,
+    "wins": 7946,
     "winrate": 48.2
    },
    "late": {
-    "games": 3288,
-    "wins": 1578,
+    "games": 3305,
+    "wins": 1587,
     "winrate": 48.0
    }
   },
   {
    "alias": "Qiyana",
    "early": {
-    "games": 4889,
-    "wins": 2591,
-    "winrate": 53.0
+    "games": 4913,
+    "wins": 2598,
+    "winrate": 52.9
    },
    "mid": {
-    "games": 24734,
-    "wins": 12299,
+    "games": 24885,
+    "wins": 12377,
     "winrate": 49.7
    },
    "late": {
-    "games": 4125,
-    "wins": 2091,
+    "games": 4146,
+    "wins": 2101,
     "winrate": 50.7
    }
   },
   {
    "alias": "Quinn",
    "early": {
-    "games": 1079,
-    "wins": 574,
-    "winrate": 53.2
+    "games": 1089,
+    "wins": 580,
+    "winrate": 53.3
    },
    "mid": {
-    "games": 6715,
-    "wins": 3324,
+    "games": 6750,
+    "wins": 3343,
     "winrate": 49.5
    },
    "late": {
-    "games": 1478,
-    "wins": 789,
+    "games": 1490,
+    "wins": 796,
     "winrate": 53.4
    }
   },
   {
    "alias": "Rakan",
    "early": {
-    "games": 2872,
-    "wins": 1387,
-    "winrate": 48.3
+    "games": 2889,
+    "wins": 1397,
+    "winrate": 48.4
    },
    "mid": {
-    "games": 14025,
-    "wins": 7187,
+    "games": 14128,
+    "wins": 7239,
     "winrate": 51.2
    },
    "late": {
-    "games": 2026,
-    "wins": 1089,
-    "winrate": 53.8
+    "games": 2038,
+    "wins": 1095,
+    "winrate": 53.7
    }
   },
   {
    "alias": "Rammus",
    "early": {
-    "games": 600,
+    "games": 602,
     "wins": 279,
-    "winrate": 46.5
+    "winrate": 46.3
    },
    "mid": {
-    "games": 3753,
-    "wins": 1937,
+    "games": 3776,
+    "wins": 1950,
     "winrate": 51.6
    },
    "late": {
-    "games": 984,
-    "wins": 523,
-    "winrate": 53.2
+    "games": 988,
+    "wins": 525,
+    "winrate": 53.1
    }
   },
   {
    "alias": "RekSai",
    "early": {
-    "games": 1138,
-    "wins": 594,
+    "games": 1145,
+    "wins": 598,
     "winrate": 52.2
    },
    "mid": {
-    "games": 6510,
-    "wins": 3364,
+    "games": 6563,
+    "wins": 3392,
     "winrate": 51.7
    },
    "late": {
-    "games": 872,
-    "wins": 445,
-    "winrate": 51.0
+    "games": 883,
+    "wins": 451,
+    "winrate": 51.1
    }
   },
   {
    "alias": "Rell",
    "early": {
-    "games": 3657,
-    "wins": 1927,
-    "winrate": 52.7
+    "games": 3679,
+    "wins": 1935,
+    "winrate": 52.6
    },
    "mid": {
-    "games": 17689,
-    "wins": 9316,
-    "winrate": 52.7
+    "games": 17782,
+    "wins": 9360,
+    "winrate": 52.6
    },
    "late": {
-    "games": 2553,
-    "wins": 1298,
-    "winrate": 50.8
+    "games": 2569,
+    "wins": 1307,
+    "winrate": 50.9
    }
   },
   {
    "alias": "Renata",
    "early": {
-    "games": 1268,
-    "wins": 598,
-    "winrate": 47.2
+    "games": 1279,
+    "wins": 603,
+    "winrate": 47.1
    },
    "mid": {
-    "games": 5793,
-    "wins": 2874,
+    "games": 5839,
+    "wins": 2898,
     "winrate": 49.6
    },
    "late": {
-    "games": 785,
-    "wins": 392,
-    "winrate": 49.9
+    "games": 789,
+    "wins": 396,
+    "winrate": 50.2
    }
   },
   {
    "alias": "Renekton",
    "early": {
-    "games": 2998,
-    "wins": 1463,
+    "games": 3011,
+    "wins": 1468,
     "winrate": 48.8
    },
    "mid": {
-    "games": 15437,
-    "wins": 7666,
+    "games": 15513,
+    "wins": 7707,
     "winrate": 49.7
    },
    "late": {
-    "games": 3081,
-    "wins": 1468,
-    "winrate": 47.6
+    "games": 3106,
+    "wins": 1483,
+    "winrate": 47.7
    }
   },
   {
    "alias": "Rengar",
    "early": {
-    "games": 2148,
-    "wins": 1056,
-    "winrate": 49.2
+    "games": 2159,
+    "wins": 1059,
+    "winrate": 49.1
    },
    "mid": {
-    "games": 11528,
-    "wins": 5677,
-    "winrate": 49.2
+    "games": 11592,
+    "wins": 5714,
+    "winrate": 49.3
    },
    "late": {
-    "games": 2002,
-    "wins": 1029,
+    "games": 2023,
+    "wins": 1039,
     "winrate": 51.4
    }
   },
   {
    "alias": "Riven",
    "early": {
-    "games": 1575,
-    "wins": 781,
-    "winrate": 49.6
+    "games": 1579,
+    "wins": 784,
+    "winrate": 49.7
    },
    "mid": {
-    "games": 9396,
-    "wins": 4824,
-    "winrate": 51.3
+    "games": 9469,
+    "wins": 4865,
+    "winrate": 51.4
    },
    "late": {
-    "games": 1500,
-    "wins": 802,
-    "winrate": 53.5
+    "games": 1510,
+    "wins": 804,
+    "winrate": 53.2
    }
   },
   {
    "alias": "Rumble",
    "early": {
-    "games": 1567,
-    "wins": 718,
+    "games": 1571,
+    "wins": 719,
     "winrate": 45.8
    },
    "mid": {
-    "games": 7095,
-    "wins": 3449,
+    "games": 7130,
+    "wins": 3467,
     "winrate": 48.6
    },
    "late": {
-    "games": 1232,
-    "wins": 605,
-    "winrate": 49.1
+    "games": 1239,
+    "wins": 607,
+    "winrate": 49.0
    }
   },
   {
    "alias": "Ryze",
    "early": {
-    "games": 2039,
-    "wins": 809,
-    "winrate": 39.7
+    "games": 2052,
+    "wins": 811,
+    "winrate": 39.5
    },
    "mid": {
-    "games": 10200,
-    "wins": 4877,
+    "games": 10264,
+    "wins": 4909,
     "winrate": 47.8
    },
    "late": {
-    "games": 1613,
-    "wins": 783,
+    "games": 1620,
+    "wins": 786,
     "winrate": 48.5
    }
   },
   {
    "alias": "Samira",
    "early": {
-    "games": 1280,
-    "wins": 633,
-    "winrate": 49.5
+    "games": 1289,
+    "wins": 640,
+    "winrate": 49.7
    },
    "mid": {
-    "games": 7741,
-    "wins": 3828,
+    "games": 7788,
+    "wins": 3858,
     "winrate": 49.5
    },
    "late": {
-    "games": 1545,
-    "wins": 809,
-    "winrate": 52.4
+    "games": 1559,
+    "wins": 815,
+    "winrate": 52.3
    }
   },
   {
    "alias": "Sejuani",
    "early": {
-    "games": 876,
-    "wins": 433,
-    "winrate": 49.4
+    "games": 882,
+    "wins": 435,
+    "winrate": 49.3
    },
    "mid": {
-    "games": 5212,
-    "wins": 2660,
+    "games": 5246,
+    "wins": 2676,
     "winrate": 51.0
    },
    "late": {
-    "games": 1182,
-    "wins": 631,
-    "winrate": 53.4
+    "games": 1197,
+    "wins": 640,
+    "winrate": 53.5
    }
   },
   {
    "alias": "Senna",
    "early": {
-    "games": 2641,
-    "wins": 1267,
+    "games": 2659,
+    "wins": 1277,
     "winrate": 48.0
    },
    "mid": {
-    "games": 16381,
-    "wins": 8316,
+    "games": 16487,
+    "wins": 8378,
     "winrate": 50.8
    },
    "late": {
-    "games": 3640,
-    "wins": 1861,
-    "winrate": 51.1
+    "games": 3668,
+    "wins": 1877,
+    "winrate": 51.2
    }
   },
   {
    "alias": "Seraphine",
    "early": {
-    "games": 3646,
-    "wins": 1777,
+    "games": 3658,
+    "wins": 1781,
     "winrate": 48.7
    },
    "mid": {
-    "games": 22550,
-    "wins": 11392,
+    "games": 22681,
+    "wins": 11449,
     "winrate": 50.5
    },
    "late": {
-    "games": 5820,
-    "wins": 3057,
+    "games": 5851,
+    "wins": 3073,
     "winrate": 52.5
    }
   },
   {
    "alias": "Sett",
    "early": {
-    "games": 1947,
-    "wins": 974,
-    "winrate": 50.0
+    "games": 1954,
+    "wins": 978,
+    "winrate": 50.1
    },
    "mid": {
-    "games": 12588,
-    "wins": 6382,
+    "games": 12678,
+    "wins": 6424,
     "winrate": 50.7
    },
    "late": {
-    "games": 3265,
-    "wins": 1679,
+    "games": 3289,
+    "wins": 1690,
     "winrate": 51.4
    }
   },
   {
    "alias": "Shaco",
    "early": {
-    "games": 1863,
-    "wins": 940,
+    "games": 1868,
+    "wins": 943,
     "winrate": 50.5
    },
    "mid": {
-    "games": 12775,
-    "wins": 6421,
+    "games": 12865,
+    "wins": 6465,
     "winrate": 50.3
    },
    "late": {
-    "games": 3818,
-    "wins": 2011,
-    "winrate": 52.7
+    "games": 3841,
+    "wins": 2022,
+    "winrate": 52.6
    }
   },
   {
    "alias": "Shen",
    "early": {
-    "games": 2301,
-    "wins": 1203,
+    "games": 2311,
+    "wins": 1209,
     "winrate": 52.3
    },
    "mid": {
-    "games": 13146,
-    "wins": 6630,
+    "games": 13205,
+    "wins": 6659,
     "winrate": 50.4
    },
    "late": {
-    "games": 2422,
-    "wins": 1197,
+    "games": 2437,
+    "wins": 1203,
     "winrate": 49.4
    }
   },
   {
    "alias": "Shyvana",
    "early": {
-    "games": 1800,
-    "wins": 893,
+    "games": 1806,
+    "wins": 896,
     "winrate": 49.6
    },
    "mid": {
-    "games": 12156,
-    "wins": 6183,
-    "winrate": 50.9
+    "games": 12214,
+    "wins": 6210,
+    "winrate": 50.8
    },
    "late": {
-    "games": 2668,
-    "wins": 1361,
+    "games": 2678,
+    "wins": 1366,
     "winrate": 51.0
    }
   },
   {
    "alias": "Singed",
    "early": {
-    "games": 1349,
-    "wins": 659,
-    "winrate": 48.9
+    "games": 1358,
+    "wins": 663,
+    "winrate": 48.8
    },
    "mid": {
-    "games": 8370,
-    "wins": 4394,
+    "games": 8425,
+    "wins": 4426,
     "winrate": 52.5
    },
    "late": {
-    "games": 1694,
-    "wins": 835,
-    "winrate": 49.3
+    "games": 1705,
+    "wins": 842,
+    "winrate": 49.4
    }
   },
   {
    "alias": "Sion",
    "early": {
-    "games": 2517,
-    "wins": 1242,
+    "games": 2535,
+    "wins": 1251,
     "winrate": 49.3
    },
    "mid": {
-    "games": 15615,
-    "wins": 7941,
-    "winrate": 50.9
+    "games": 15744,
+    "wins": 7999,
+    "winrate": 50.8
    },
    "late": {
-    "games": 3279,
-    "wins": 1657,
+    "games": 3307,
+    "wins": 1670,
     "winrate": 50.5
    }
   },
   {
    "alias": "Sivir",
    "early": {
-    "games": 1725,
-    "wins": 791,
-    "winrate": 45.9
+    "games": 1734,
+    "wins": 797,
+    "winrate": 46.0
    },
    "mid": {
-    "games": 10459,
-    "wins": 5311,
+    "games": 10517,
+    "wins": 5340,
     "winrate": 50.8
    },
    "late": {
-    "games": 2182,
-    "wins": 1155,
+    "games": 2197,
+    "wins": 1162,
     "winrate": 52.9
    }
   },
   {
    "alias": "Skarner",
    "early": {
-    "games": 1105,
-    "wins": 548,
+    "games": 1111,
+    "wins": 551,
     "winrate": 49.6
    },
    "mid": {
-    "games": 6081,
-    "wins": 3067,
+    "games": 6126,
+    "wins": 3087,
     "winrate": 50.4
    },
    "late": {
-    "games": 949,
-    "wins": 472,
-    "winrate": 49.7
+    "games": 956,
+    "wins": 473,
+    "winrate": 49.5
    }
   },
   {
    "alias": "Smolder",
    "early": {
-    "games": 1090,
-    "wins": 461,
-    "winrate": 42.3
+    "games": 1097,
+    "wins": 465,
+    "winrate": 42.4
    },
    "mid": {
-    "games": 8830,
-    "wins": 4244,
+    "games": 8927,
+    "wins": 4294,
     "winrate": 48.1
    },
    "late": {
-    "games": 2844,
-    "wins": 1531,
+    "games": 2864,
+    "wins": 1541,
     "winrate": 53.8
    }
   },
   {
    "alias": "Sona",
    "early": {
-    "games": 1540,
-    "wins": 711,
+    "games": 1551,
+    "wins": 717,
     "winrate": 46.2
    },
    "mid": {
-    "games": 10442,
-    "wins": 5285,
-    "winrate": 50.6
+    "games": 10517,
+    "wins": 5313,
+    "winrate": 50.5
    },
    "late": {
-    "games": 1630,
-    "wins": 839,
-    "winrate": 51.5
+    "games": 1645,
+    "wins": 845,
+    "winrate": 51.4
    }
   },
   {
    "alias": "Soraka",
    "early": {
-    "games": 1438,
-    "wins": 776,
-    "winrate": 54.0
+    "games": 1446,
+    "wins": 780,
+    "winrate": 53.9
    },
    "mid": {
-    "games": 8882,
-    "wins": 4356,
+    "games": 8929,
+    "wins": 4374,
     "winrate": 49.0
    },
    "late": {
-    "games": 1760,
-    "wins": 913,
-    "winrate": 51.9
+    "games": 1767,
+    "wins": 916,
+    "winrate": 51.8
    }
   },
   {
    "alias": "Swain",
    "early": {
-    "games": 2659,
-    "wins": 1428,
-    "winrate": 53.7
+    "games": 2669,
+    "wins": 1430,
+    "winrate": 53.6
    },
    "mid": {
-    "games": 14787,
-    "wins": 7527,
+    "games": 14889,
+    "wins": 7583,
     "winrate": 50.9
    },
    "late": {
-    "games": 3214,
-    "wins": 1561,
-    "winrate": 48.6
+    "games": 3234,
+    "wins": 1568,
+    "winrate": 48.5
    }
   },
   {
    "alias": "Sylas",
    "early": {
-    "games": 7857,
-    "wins": 3989,
-    "winrate": 50.8
+    "games": 7899,
+    "wins": 4008,
+    "winrate": 50.7
    },
    "mid": {
-    "games": 39545,
-    "wins": 19496,
+    "games": 39813,
+    "wins": 19621,
     "winrate": 49.3
    },
    "late": {
-    "games": 6566,
-    "wins": 3094,
+    "games": 6611,
+    "wins": 3112,
     "winrate": 47.1
    }
   },
   {
    "alias": "Syndra",
    "early": {
-    "games": 5142,
-    "wins": 2474,
+    "games": 5161,
+    "wins": 2483,
     "winrate": 48.1
    },
    "mid": {
-    "games": 27531,
-    "wins": 13978,
+    "games": 27672,
+    "wins": 14047,
     "winrate": 50.8
    },
    "late": {
-    "games": 5254,
-    "wins": 2596,
-    "winrate": 49.4
+    "games": 5277,
+    "wins": 2611,
+    "winrate": 49.5
    }
   },
   {
    "alias": "TahmKench",
    "early": {
-    "games": 1429,
+    "games": 1435,
     "wins": 741,
-    "winrate": 51.9
+    "winrate": 51.6
    },
    "mid": {
-    "games": 9299,
-    "wins": 4611,
+    "games": 9355,
+    "wins": 4637,
     "winrate": 49.6
    },
    "late": {
-    "games": 2203,
-    "wins": 1100,
-    "winrate": 49.9
+    "games": 2221,
+    "wins": 1105,
+    "winrate": 49.8
    }
   },
   {
    "alias": "Taliyah",
    "early": {
-    "games": 3660,
-    "wins": 1990,
-    "winrate": 54.4
+    "games": 3689,
+    "wins": 2001,
+    "winrate": 54.2
    },
    "mid": {
-    "games": 16445,
-    "wins": 8367,
+    "games": 16576,
+    "wins": 8430,
     "winrate": 50.9
    },
    "late": {
-    "games": 2517,
-    "wins": 1217,
-    "winrate": 48.4
+    "games": 2534,
+    "wins": 1228,
+    "winrate": 48.5
    }
   },
   {
    "alias": "Talon",
    "early": {
-    "games": 3973,
-    "wins": 2051,
-    "winrate": 51.6
+    "games": 4000,
+    "wins": 2061,
+    "winrate": 51.5
    },
    "mid": {
-    "games": 20952,
-    "wins": 10508,
+    "games": 21089,
+    "wins": 10581,
     "winrate": 50.2
    },
    "late": {
-    "games": 4076,
-    "wins": 1996,
+    "games": 4094,
+    "wins": 2008,
     "winrate": 49.0
    }
   },
   {
    "alias": "Taric",
    "early": {
-    "games": 843,
+    "games": 844,
     "wins": 419,
-    "winrate": 49.7
+    "winrate": 49.6
    },
    "mid": {
-    "games": 4211,
-    "wins": 2159,
-    "winrate": 51.3
+    "games": 4232,
+    "wins": 2168,
+    "winrate": 51.2
    },
    "late": {
-    "games": 632,
-    "wins": 323,
-    "winrate": 51.1
+    "games": 635,
+    "wins": 325,
+    "winrate": 51.2
    }
   },
   {
    "alias": "Teemo",
    "early": {
-    "games": 2570,
-    "wins": 1211,
-    "winrate": 47.1
+    "games": 2588,
+    "wins": 1223,
+    "winrate": 47.3
    },
    "mid": {
-    "games": 15413,
-    "wins": 7980,
+    "games": 15524,
+    "wins": 8046,
     "winrate": 51.8
    },
    "late": {
-    "games": 5534,
-    "wins": 2937,
+    "games": 5567,
+    "wins": 2957,
     "winrate": 53.1
    }
   },
   {
    "alias": "Thresh",
    "early": {
-    "games": 4874,
-    "wins": 2558,
+    "games": 4891,
+    "wins": 2570,
     "winrate": 52.5
    },
    "mid": {
-    "games": 28612,
-    "wins": 14630,
-    "winrate": 51.1
+    "games": 28784,
+    "wins": 14732,
+    "winrate": 51.2
    },
    "late": {
-    "games": 5341,
-    "wins": 2615,
+    "games": 5374,
+    "wins": 2631,
     "winrate": 49.0
    }
   },
   {
    "alias": "Tristana",
    "early": {
-    "games": 5055,
-    "wins": 2538,
-    "winrate": 50.2
+    "games": 5063,
+    "wins": 2539,
+    "winrate": 50.1
    },
    "mid": {
-    "games": 26845,
-    "wins": 13357,
+    "games": 26927,
+    "wins": 13404,
     "winrate": 49.8
    },
    "late": {
-    "games": 4691,
-    "wins": 2387,
-    "winrate": 50.9
+    "games": 4709,
+    "wins": 2400,
+    "winrate": 51.0
    }
   },
   {
    "alias": "Trundle",
    "early": {
-    "games": 1132,
-    "wins": 548,
-    "winrate": 48.4
+    "games": 1138,
+    "wins": 550,
+    "winrate": 48.3
    },
    "mid": {
-    "games": 6737,
-    "wins": 3415,
+    "games": 6781,
+    "wins": 3435,
     "winrate": 50.7
    },
    "late": {
-    "games": 1556,
-    "wins": 750,
+    "games": 1563,
+    "wins": 754,
     "winrate": 48.2
    }
   },
   {
    "alias": "Tryndamere",
    "early": {
-    "games": 2241,
-    "wins": 1216,
-    "winrate": 54.3
+    "games": 2261,
+    "wins": 1231,
+    "winrate": 54.4
    },
    "mid": {
-    "games": 10839,
-    "wins": 5514,
+    "games": 10904,
+    "wins": 5550,
     "winrate": 50.9
    },
    "late": {
-    "games": 2305,
-    "wins": 1154,
+    "games": 2319,
+    "wins": 1161,
     "winrate": 50.1
    }
   },
   {
    "alias": "TwistedFate",
    "early": {
-    "games": 3020,
-    "wins": 1443,
+    "games": 3041,
+    "wins": 1454,
     "winrate": 47.8
    },
    "mid": {
-    "games": 16360,
-    "wins": 8450,
-    "winrate": 51.7
+    "games": 16470,
+    "wins": 8501,
+    "winrate": 51.6
    },
    "late": {
-    "games": 2537,
-    "wins": 1214,
-    "winrate": 47.9
+    "games": 2559,
+    "wins": 1221,
+    "winrate": 47.7
    }
   },
   {
    "alias": "Twitch",
    "early": {
-    "games": 1663,
-    "wins": 837,
+    "games": 1670,
+    "wins": 840,
     "winrate": 50.3
    },
    "mid": {
-    "games": 11008,
-    "wins": 5427,
-    "winrate": 49.3
+    "games": 11112,
+    "wins": 5468,
+    "winrate": 49.2
    },
    "late": {
-    "games": 2665,
-    "wins": 1454,
+    "games": 2687,
+    "wins": 1467,
     "winrate": 54.6
    }
   },
@@ -2616,517 +2616,517 @@
     "winrate": 48.9
    },
    "mid": {
-    "games": 6722,
-    "wins": 3336,
+    "games": 6764,
+    "wins": 3357,
     "winrate": 49.6
    },
    "late": {
-    "games": 1183,
-    "wins": 542,
-    "winrate": 45.8
+    "games": 1189,
+    "wins": 546,
+    "winrate": 45.9
    }
   },
   {
    "alias": "Urgot",
    "early": {
-    "games": 1355,
-    "wins": 666,
+    "games": 1363,
+    "wins": 671,
     "winrate": 49.2
    },
    "mid": {
-    "games": 7997,
-    "wins": 4177,
+    "games": 8052,
+    "wins": 4204,
     "winrate": 52.2
    },
    "late": {
-    "games": 1748,
-    "wins": 857,
-    "winrate": 49.0
+    "games": 1759,
+    "wins": 863,
+    "winrate": 49.1
    }
   },
   {
    "alias": "Varus",
    "early": {
-    "games": 2425,
-    "wins": 1193,
+    "games": 2436,
+    "wins": 1199,
     "winrate": 49.2
    },
    "mid": {
-    "games": 12684,
-    "wins": 6110,
+    "games": 12796,
+    "wins": 6164,
     "winrate": 48.2
    },
    "late": {
-    "games": 2610,
-    "wins": 1165,
+    "games": 2636,
+    "wins": 1175,
     "winrate": 44.6
    }
   },
   {
    "alias": "Vayne",
    "early": {
-    "games": 2120,
-    "wins": 1024,
+    "games": 2138,
+    "wins": 1033,
     "winrate": 48.3
    },
    "mid": {
-    "games": 12797,
-    "wins": 6194,
+    "games": 12912,
+    "wins": 6253,
     "winrate": 48.4
    },
    "late": {
-    "games": 2725,
-    "wins": 1382,
+    "games": 2752,
+    "wins": 1396,
     "winrate": 50.7
    }
   },
   {
    "alias": "Veigar",
    "early": {
-    "games": 2055,
-    "wins": 1010,
-    "winrate": 49.1
+    "games": 2062,
+    "wins": 1017,
+    "winrate": 49.3
    },
    "mid": {
-    "games": 13986,
-    "wins": 7225,
+    "games": 14061,
+    "wins": 7269,
     "winrate": 51.7
    },
    "late": {
-    "games": 4247,
-    "wins": 2242,
-    "winrate": 52.8
+    "games": 4270,
+    "wins": 2259,
+    "winrate": 52.9
    }
   },
   {
    "alias": "Velkoz",
    "early": {
-    "games": 1969,
-    "wins": 1127,
+    "games": 1979,
+    "wins": 1132,
     "winrate": 57.2
    },
    "mid": {
-    "games": 12068,
-    "wins": 6140,
+    "games": 12157,
+    "wins": 6188,
     "winrate": 50.9
    },
    "late": {
-    "games": 3361,
-    "wins": 1629,
-    "winrate": 48.5
+    "games": 3383,
+    "wins": 1639,
+    "winrate": 48.4
    }
   },
   {
    "alias": "Vex",
    "early": {
-    "games": 1798,
-    "wins": 932,
-    "winrate": 51.8
+    "games": 1809,
+    "wins": 938,
+    "winrate": 51.9
    },
    "mid": {
-    "games": 9621,
-    "wins": 4811,
+    "games": 9667,
+    "wins": 4834,
     "winrate": 50.0
    },
    "late": {
-    "games": 2283,
-    "wins": 1131,
-    "winrate": 49.5
+    "games": 2294,
+    "wins": 1138,
+    "winrate": 49.6
    }
   },
   {
    "alias": "Vi",
    "early": {
-    "games": 2700,
-    "wins": 1282,
+    "games": 2714,
+    "wins": 1289,
     "winrate": 47.5
    },
    "mid": {
-    "games": 13943,
-    "wins": 6897,
+    "games": 14042,
+    "wins": 6945,
     "winrate": 49.5
    },
    "late": {
-    "games": 2700,
-    "wins": 1350,
+    "games": 2716,
+    "wins": 1357,
     "winrate": 50.0
    }
   },
   {
    "alias": "Viego",
    "early": {
-    "games": 3757,
-    "wins": 1886,
+    "games": 3772,
+    "wins": 1895,
     "winrate": 50.2
    },
    "mid": {
-    "games": 20919,
-    "wins": 10073,
+    "games": 21062,
+    "wins": 10147,
     "winrate": 48.2
    },
    "late": {
-    "games": 4328,
-    "wins": 2186,
+    "games": 4353,
+    "wins": 2199,
     "winrate": 50.5
    }
   },
   {
    "alias": "Viktor",
    "early": {
-    "games": 5232,
-    "wins": 2442,
-    "winrate": 46.7
+    "games": 5254,
+    "wins": 2447,
+    "winrate": 46.6
    },
    "mid": {
-    "games": 27720,
-    "wins": 14129,
+    "games": 27867,
+    "wins": 14214,
     "winrate": 51.0
    },
    "late": {
-    "games": 5596,
-    "wins": 2792,
+    "games": 5624,
+    "wins": 2806,
     "winrate": 49.9
    }
   },
   {
    "alias": "Vladimir",
    "early": {
-    "games": 2472,
-    "wins": 1231,
+    "games": 2486,
+    "wins": 1237,
     "winrate": 49.8
    },
    "mid": {
-    "games": 13832,
-    "wins": 6947,
+    "games": 13926,
+    "wins": 6992,
     "winrate": 50.2
    },
    "late": {
-    "games": 2199,
-    "wins": 1205,
+    "games": 2220,
+    "wins": 1216,
     "winrate": 54.8
    }
   },
   {
    "alias": "Volibear",
    "early": {
-    "games": 1756,
-    "wins": 889,
+    "games": 1766,
+    "wins": 894,
     "winrate": 50.6
    },
    "mid": {
-    "games": 10121,
-    "wins": 4983,
+    "games": 10211,
+    "wins": 5024,
     "winrate": 49.2
    },
    "late": {
-    "games": 2298,
-    "wins": 1090,
-    "winrate": 47.4
+    "games": 2324,
+    "wins": 1100,
+    "winrate": 47.3
    }
   },
   {
    "alias": "Warwick",
    "early": {
-    "games": 2181,
-    "wins": 1194,
+    "games": 2193,
+    "wins": 1200,
     "winrate": 54.7
    },
    "mid": {
-    "games": 13057,
-    "wins": 6716,
+    "games": 13142,
+    "wins": 6757,
     "winrate": 51.4
    },
    "late": {
-    "games": 3590,
-    "wins": 1830,
+    "games": 3603,
+    "wins": 1838,
     "winrate": 51.0
    }
   },
   {
    "alias": "Xayah",
    "early": {
-    "games": 2807,
-    "wins": 1430,
-    "winrate": 50.9
+    "games": 2817,
+    "wins": 1436,
+    "winrate": 51.0
    },
    "mid": {
-    "games": 15004,
-    "wins": 7676,
-    "winrate": 51.2
+    "games": 15100,
+    "wins": 7719,
+    "winrate": 51.1
    },
    "late": {
-    "games": 2780,
-    "wins": 1525,
-    "winrate": 54.9
+    "games": 2791,
+    "wins": 1529,
+    "winrate": 54.8
    }
   },
   {
    "alias": "Xerath",
    "early": {
-    "games": 3005,
-    "wins": 1582,
-    "winrate": 52.6
+    "games": 3026,
+    "wins": 1596,
+    "winrate": 52.7
    },
    "mid": {
-    "games": 17541,
-    "wins": 8862,
+    "games": 17661,
+    "wins": 8927,
     "winrate": 50.5
    },
    "late": {
-    "games": 4811,
-    "wins": 2392,
+    "games": 4846,
+    "wins": 2408,
     "winrate": 49.7
    }
   },
   {
    "alias": "XinZhao",
    "early": {
-    "games": 1924,
-    "wins": 868,
-    "winrate": 45.1
+    "games": 1932,
+    "wins": 870,
+    "winrate": 45.0
    },
    "mid": {
-    "games": 9609,
-    "wins": 4811,
+    "games": 9680,
+    "wins": 4845,
     "winrate": 50.1
    },
    "late": {
-    "games": 1741,
-    "wins": 865,
+    "games": 1753,
+    "wins": 872,
     "winrate": 49.7
    }
   },
   {
    "alias": "Yasuo",
    "early": {
-    "games": 5851,
-    "wins": 3023,
-    "winrate": 51.7
+    "games": 5889,
+    "wins": 3040,
+    "winrate": 51.6
    },
    "mid": {
-    "games": 33152,
-    "wins": 16714,
+    "games": 33330,
+    "wins": 16799,
     "winrate": 50.4
    },
    "late": {
-    "games": 6465,
-    "wins": 3125,
+    "games": 6506,
+    "wins": 3142,
     "winrate": 48.3
    }
   },
   {
    "alias": "Yone",
    "early": {
-    "games": 8890,
-    "wins": 4420,
+    "games": 8940,
+    "wins": 4445,
     "winrate": 49.7
    },
    "mid": {
-    "games": 46624,
-    "wins": 23451,
+    "games": 46901,
+    "wins": 23579,
     "winrate": 50.3
    },
    "late": {
-    "games": 9457,
-    "wins": 4798,
+    "games": 9532,
+    "wins": 4836,
     "winrate": 50.7
    }
   },
   {
    "alias": "Yorick",
    "early": {
-    "games": 1732,
-    "wins": 930,
-    "winrate": 53.7
+    "games": 1744,
+    "wins": 935,
+    "winrate": 53.6
    },
    "mid": {
-    "games": 9425,
-    "wins": 4799,
+    "games": 9472,
+    "wins": 4825,
     "winrate": 50.9
    },
    "late": {
-    "games": 2356,
-    "wins": 1048,
+    "games": 2371,
+    "wins": 1056,
     "winrate": 44.5
    }
   },
   {
    "alias": "Yunara",
    "early": {
-    "games": 6583,
-    "wins": 3055,
-    "winrate": 46.4
+    "games": 6615,
+    "wins": 3075,
+    "winrate": 46.5
    },
    "mid": {
-    "games": 32942,
-    "wins": 16712,
-    "winrate": 50.7
+    "games": 33119,
+    "wins": 16810,
+    "winrate": 50.8
    },
    "late": {
-    "games": 5135,
-    "wins": 2807,
-    "winrate": 54.7
+    "games": 5163,
+    "wins": 2819,
+    "winrate": 54.6
    }
   },
   {
    "alias": "Yuumi",
    "early": {
-    "games": 2376,
-    "wins": 949,
+    "games": 2391,
+    "wins": 954,
     "winrate": 39.9
    },
    "mid": {
-    "games": 11110,
-    "wins": 4931,
+    "games": 11174,
+    "wins": 4962,
     "winrate": 44.4
    },
    "late": {
-    "games": 1849,
-    "wins": 1009,
-    "winrate": 54.6
+    "games": 1873,
+    "wins": 1021,
+    "winrate": 54.5
    }
   },
   {
    "alias": "Zaahen",
    "early": {
-    "games": 1736,
-    "wins": 809,
+    "games": 1747,
+    "wins": 814,
     "winrate": 46.6
    },
    "mid": {
-    "games": 10136,
-    "wins": 5139,
+    "games": 10204,
+    "wins": 5178,
     "winrate": 50.7
    },
    "late": {
-    "games": 1782,
-    "wins": 888,
-    "winrate": 49.8
+    "games": 1797,
+    "wins": 899,
+    "winrate": 50.0
    }
   },
   {
    "alias": "Zac",
    "early": {
-    "games": 1549,
-    "wins": 784,
-    "winrate": 50.6
+    "games": 1565,
+    "wins": 791,
+    "winrate": 50.5
    },
    "mid": {
-    "games": 8535,
-    "wins": 4286,
+    "games": 8585,
+    "wins": 4308,
     "winrate": 50.2
    },
    "late": {
-    "games": 1484,
-    "wins": 792,
-    "winrate": 53.4
+    "games": 1493,
+    "wins": 796,
+    "winrate": 53.3
    }
   },
   {
    "alias": "Zed",
    "early": {
-    "games": 3707,
-    "wins": 1836,
+    "games": 3728,
+    "wins": 1847,
     "winrate": 49.5
    },
    "mid": {
-    "games": 22218,
-    "wins": 11050,
+    "games": 22372,
+    "wins": 11126,
     "winrate": 49.7
    },
    "late": {
-    "games": 4937,
-    "wins": 2479,
+    "games": 4981,
+    "wins": 2501,
     "winrate": 50.2
    }
   },
   {
    "alias": "Zeri",
    "early": {
-    "games": 3765,
-    "wins": 1879,
+    "games": 3795,
+    "wins": 1895,
     "winrate": 49.9
    },
    "mid": {
-    "games": 18955,
-    "wins": 9719,
+    "games": 19128,
+    "wins": 9804,
     "winrate": 51.3
    },
    "late": {
-    "games": 2622,
-    "wins": 1380,
-    "winrate": 52.6
+    "games": 2649,
+    "wins": 1392,
+    "winrate": 52.5
    }
   },
   {
    "alias": "Ziggs",
    "early": {
-    "games": 1614,
-    "wins": 828,
+    "games": 1624,
+    "wins": 833,
     "winrate": 51.3
    },
    "mid": {
-    "games": 8701,
-    "wins": 4409,
+    "games": 8754,
+    "wins": 4438,
     "winrate": 50.7
    },
    "late": {
-    "games": 2490,
-    "wins": 1125,
-    "winrate": 45.2
+    "games": 2510,
+    "wins": 1133,
+    "winrate": 45.1
    }
   },
   {
    "alias": "Zilean",
    "early": {
-    "games": 1300,
-    "wins": 663,
-    "winrate": 51.0
+    "games": 1310,
+    "wins": 666,
+    "winrate": 50.8
    },
    "mid": {
-    "games": 8488,
-    "wins": 4302,
+    "games": 8537,
+    "wins": 4329,
     "winrate": 50.7
    },
    "late": {
-    "games": 1645,
-    "wins": 878,
-    "winrate": 53.4
+    "games": 1656,
+    "wins": 883,
+    "winrate": 53.3
    }
   },
   {
    "alias": "Zoe",
    "early": {
-    "games": 2369,
-    "wins": 1333,
-    "winrate": 56.3
+    "games": 2387,
+    "wins": 1346,
+    "winrate": 56.4
    },
    "mid": {
-    "games": 12149,
-    "wins": 6161,
+    "games": 12256,
+    "wins": 6214,
     "winrate": 50.7
    },
    "late": {
-    "games": 2315,
-    "wins": 1101,
-    "winrate": 47.6
+    "games": 2329,
+    "wins": 1105,
+    "winrate": 47.4
    }
   },
   {
    "alias": "Zyra",
    "early": {
-    "games": 2458,
-    "wins": 1306,
-    "winrate": 53.1
+    "games": 2475,
+    "wins": 1317,
+    "winrate": 53.2
    },
    "mid": {
-    "games": 13970,
-    "wins": 7170,
+    "games": 14084,
+    "wins": 7221,
     "winrate": 51.3
    },
    "late": {
-    "games": 3965,
-    "wins": 1980,
+    "games": 4000,
+    "wins": 1997,
     "winrate": 49.9
    }
   }
